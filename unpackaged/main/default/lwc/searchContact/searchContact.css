@@ -1,0 +1,34 @@
+.slds-list__item {
+    margin-bottom: 10px;
+    padding: 10px;
+    border-bottom: 1px solid #e1e1e1;
+}
+
+.slds-list__item button {
+    background-color: #006F97;
+    color: white;
+    border: none;
+    padding: 5px 15px;
+    cursor: pointer;
+    text-decoration: none;
+    border-radius: 3px;
+}
+
+.slds-list__item button:hover {
+    background-color: #005C84;
+}
+
+.slds-input {
+    margin-bottom: 20px;
+}
+
+.slds-m-top_small {
+    margin-top: 15px;
+}
+
+.no-results {
+    font-size: 14px;
+    color: #d13e3e;
+    font-weight: bold;
+    text-align: center;
+}

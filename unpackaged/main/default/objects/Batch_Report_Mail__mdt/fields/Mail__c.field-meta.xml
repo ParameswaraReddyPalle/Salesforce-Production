@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Mail__c</fullName>
+    <caseSensitive>true</caseSensitive>
+    <description>This will have the mail address the batch report need to be sent to.</description>
+    <externalId>false</externalId>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>Please enter the email address where you can get the batch results</inlineHelpText>
+    <label>Mail</label>
+    <required>false</required>
+    <type>Email</type>
+    <unique>true</unique>
+</CustomField>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Do My Rewards Expire?</label>
+    <protected>false</protected>
+    <values>
+        <field>Client__c</field>
+        <value xsi:type="xsd:string">KP</value>
+    </values>
+    <values>
+        <field>Language__c</field>
+        <value xsi:type="xsd:string">English</value>
+    </values>
+    <values>
+        <field>Message_1__c</field>
+        <value xsi:type="xsd:string">You can earn rewards until December 31, 2025, and the rewards you earn will be available to spend until March 31, 2026 for eligible and active Kaiser Permanente members. 
+If you leave Kaiser Permanente, your rewards will be available for 30 days after your coverage termination date. </value>
+    </values>
+</CustomMetadata>

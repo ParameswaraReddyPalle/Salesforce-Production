@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Group__c</fullName>
+    <label>Group</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>APL Product/Medline</fullName>
+                <default>false</default>
+                <label>APL Product/Medline</label>
+            </value>
+            <value>
+                <fullName>Cantey/Admin</fullName>
+                <default>false</default>
+                <label>Cantey/Admin</label>
+            </value>
+            <value>
+                <fullName>Configuration &amp; Implementation</fullName>
+                <default>false</default>
+                <label>Configuration &amp; Implementation</label>
+            </value>
+            <value>
+                <fullName>Data &amp; Analytics</fullName>
+                <default>false</default>
+                <label>Data &amp; Analytics</label>
+            </value>
+            <value>
+                <fullName>Eligibility &amp; Issuance</fullName>
+                <default>false</default>
+                <label>Eligibility &amp; Issuance</label>
+            </value>
+            <value>
+                <fullName>Fraud</fullName>
+                <default>false</default>
+                <label>Fraud</label>
+            </value>
+            <value>
+                <fullName>Sunny App</fullName>
+                <default>false</default>
+                <label>Sunny App</label>
+            </value>
+            <value>
+                <fullName>Sunny Portal</fullName>
+                <default>false</default>
+                <label>Sunny Portal</label>
+            </value>
+            <value>
+                <fullName>Issue Management</fullName>
+                <default>false</default>
+                <label>Issue Management</label>
+            </value>
+            <value>
+                <fullName>IVR</fullName>
+                <default>false</default>
+                <label>IVR</label>
+            </value>
+            <value>
+                <fullName>CRM</fullName>
+                <default>false</default>
+                <label>CRM</label>
+            </value>
+            <value>
+                <fullName>Print &amp; Collateral</fullName>
+                <default>false</default>
+                <label>Print &amp; Collateral</label>
+            </value>
+            <value>
+                <fullName>Retail Ops</fullName>
+                <default>false</default>
+                <label>Retail Ops</label>
+            </value>
+            <value>
+                <fullName>IVR Team</fullName>
+                <default>false</default>
+                <label>IVR Team</label>
+            </value>
+            <value>
+                <fullName>Database/CMS</fullName>
+                <default>false</default>
+                <label>Database/CMS</label>
+            </value>
+            <value>
+                <fullName>Testing Programs</fullName>
+                <default>false</default>
+                <label>Testing Programs</label>
+            </value>
+            <value>
+                <fullName>Transactions</fullName>
+                <default>false</default>
+                <label>Transactions</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

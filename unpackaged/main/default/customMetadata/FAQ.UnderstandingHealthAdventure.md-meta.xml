@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>What is an “Health Adventure&quot;?</label>
+    <protected>false</protected>
+    <values>
+        <field>Client__c</field>
+        <value xsi:type="xsd:string">KP</value>
+    </values>
+    <values>
+        <field>Language__c</field>
+        <value xsi:type="xsd:string">English</value>
+    </values>
+    <values>
+        <field>Message_1__c</field>
+        <value xsi:type="xsd:string">A health adventure is a fun way to build healthy habits step by step. Each one has a group of activities centered around a key aspect of your health — fitness, self-care, and healthy eating.</value>
+    </values>
+</CustomMetadata>

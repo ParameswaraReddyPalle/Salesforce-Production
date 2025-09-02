@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Entendiendo &quot;Aventura de Salud&quot;</label>
+    <protected>false</protected>
+    <values>
+        <field>Client__c</field>
+        <value xsi:type="xsd:string">KP</value>
+    </values>
+    <values>
+        <field>Language__c</field>
+        <value xsi:type="xsd:string">Spanish</value>
+    </values>
+    <values>
+        <field>Message_1__c</field>
+        <value xsi:type="xsd:string">Una aventura de salud es una forma divertida de crear hábitos saludables paso a paso. Cada una tiene un grupo de actividades centradas en un aspecto clave de su salud: acondicionamiento físico, cuidado personal y alimentación saludable.</value>
+    </values>
+</CustomMetadata>

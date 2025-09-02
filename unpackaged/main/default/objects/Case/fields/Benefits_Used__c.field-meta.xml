@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Benefits_Used__c</fullName>
+    <description>This will have the selected benefits.</description>
+    <inlineHelpText>Please select the benefits used.</inlineHelpText>
+    <label>Benefits Used</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>OTC</fullName>
+                <default>false</default>
+                <label>OTC</label>
+            </value>
+            <value>
+                <fullName>OTC + Healthy Food</fullName>
+                <default>false</default>
+                <label>OTC + Healthy Food</label>
+            </value>
+            <value>
+                <fullName>Rewards</fullName>
+                <default>false</default>
+                <label>Rewards</label>
+            </value>
+            <value>
+                <fullName>Costco</fullName>
+                <default>false</default>
+                <label>Costco</label>
+            </value>
+            <value>
+                <fullName>Fitness &amp; Wellness</fullName>
+                <default>false</default>
+                <label>Fitness &amp; Wellness</label>
+            </value>
+            <value>
+                <fullName>Healthy Living</fullName>
+                <default>false</default>
+                <label>Healthy Living</label>
+            </value>
+            <value>
+                <fullName>Lunch &amp; Learn</fullName>
+                <default>false</default>
+                <label>Lunch &amp; Learn</label>
+            </value>
+            <value>
+                <fullName>Medical Expenses</fullName>
+                <default>false</default>
+                <label>Medical Expenses</label>
+            </value>
+            <value>
+                <fullName>Home Office</fullName>
+                <default>false</default>
+                <label>Home Office</label>
+            </value>
+            <value>
+                <fullName>Flex + Rewards</fullName>
+                <default>false</default>
+                <label>Flex + Rewards</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+	<apiVersion>62.0</apiVersion>
+	<description>To show authentication popup on Contact and create a case too</description>
+	<isExposed>true</isExposed>
+	<targets>
+		<target>lightning__AppPage</target>
+		<target>lightning__RecordPage</target>
+		<target>lightning__RecordAction</target>
+	</targets>
+	<targetConfigs>
+    <targetConfig targets="lightning__RecordPage">
+      <objects>
+        <object>Contact</object>
+        <object>MessagingSession</object>
+      </objects>
+      <property name="recordId" type="String" label="Contact or Session Id" />
+    </targetConfig>
+  </targetConfigs>
+
+</LightningComponentBundle>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>¿Cómo puedo ganar recompensas?</label>
+    <protected>false</protected>
+    <values>
+        <field>Client__c</field>
+        <value xsi:type="xsd:string">KP</value>
+    </values>
+    <values>
+        <field>Language__c</field>
+        <value xsi:type="xsd:string">Spanish</value>
+    </values>
+    <values>
+        <field>Message_1__c</field>
+        <value xsi:type="xsd:string">Obtendrá recompensas al realizar actividades saludables y sencillas, como caminar, comer bien, meditar y más. Cada vez que complete una actividad en la aplicación de Kaiser Permanente o en kp.org, sus recompensas se cargarán en una tarjeta Visa® prepagada. 
+También puede ganar entradas para sorteos mensuales en los que tendrá la oportunidad de ganar $100 adicionales. 
+Consulte la sección de recompensas para ver qué actividades están disponibles y comenzar a ganar.</value>
+    </values>
+</CustomMetadata>

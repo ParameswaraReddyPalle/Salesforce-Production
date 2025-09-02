@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebLink xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Code_generator</fullName>
+    <availability>online</availability>
+    <displayType>link</displayType>
+    <encodingKey>UTF-8</encodingKey>
+    <hasMenubar>false</hasMenubar>
+    <hasScrollbars>true</hasScrollbars>
+    <hasToolbar>false</hasToolbar>
+    <height>600</height>
+    <isResizable>true</isResizable>
+    <linkType>url</linkType>
+    <masterLabel>Code generator</masterLabel>
+    <openType>newWindow</openType>
+    <position>none</position>
+    <protected>false</protected>
+    <showsLocation>false</showsLocation>
+    <showsStatus>false</showsStatus>
+    <url>https://contact-center-sunny.us.auth0.com/authorize?
+
+  response_type=code
+&amp;client_id=QpGoBVziMqgO9quOMssQYnk4JDXCxhf8
+&amp;redirect_uri=https%3A%2F%2Fsunnybenefits1.lightning.force.com%2Fapex%2FAuth0Callback
+&amp;scope=openid%20email%20profile
+&amp;audience=https%3A%2F%2Fcontact-center-sunny.us.auth0.com%2Fapi%2Fv2%2F</url>
+</WebLink>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Require_SecondaryIntent_C_When_B</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+  /* You picked a Secondary B at all */
+  NOT( ISBLANK( TEXT( Secondary_Intent_B__c ) ) ),
+
+  /* …and B is one of the nine that have a C-level under it */
+  OR(
+    /* Account &amp; Settings */
+    ISPICKVAL( Secondary_Intent_B__c , &quot;Logging In &amp; Account Preferences&quot; ),
+    ISPICKVAL( Secondary_Intent_B__c , &quot;Device Compatibility &amp; Setup&quot; ),
+    ISPICKVAL( Secondary_Intent_B__c , &quot;Data Collection &amp; Usage&quot; ),
+
+    /* Card &amp; Collateral */
+    ISPICKVAL( Secondary_Intent_B__c , &quot;Card Replacement&quot; ),
+    ISPICKVAL( Secondary_Intent_B__c , &quot;Print / Digital&quot; ),
+
+    /* Rewards, Benefits &amp; Program Questions */
+    ISPICKVAL( Secondary_Intent_B__c , &quot;Program Overview&quot; ),
+    ISPICKVAL( Secondary_Intent_B__c , &quot;Earning Rewards&quot; ),
+    ISPICKVAL( Secondary_Intent_B__c , &quot;Benefits Usage&quot; ),
+
+    /* IVR (Phone Tree) */
+    ISPICKVAL( Secondary_Intent_B__c , &quot;Ordering&quot; )
+  ),
+
+  /* …but you left Secondary C blank */
+  ISBLANK( TEXT( Secondary_Intent_C__c ) )
+)</errorConditionFormula>
+    <errorMessage>When you select this Secondary Intent B, you must also select Secondary Intent C.</errorMessage>
+</ValidationRule>

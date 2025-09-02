@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>KP</fullName>
+    <columns>MasterLabel</columns>
+    <columns>DeveloperName</columns>
+    <columns>NamespacePrefix</columns>
+    <columns>Message_1__c</columns>
+    <columns>Client__c</columns>
+    <columns>Language__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Client__c</field>
+        <operation>equals</operation>
+        <value>KP</value>
+    </filters>
+    <label>KP</label>
+    <language>en_US</language>
+</ListView>

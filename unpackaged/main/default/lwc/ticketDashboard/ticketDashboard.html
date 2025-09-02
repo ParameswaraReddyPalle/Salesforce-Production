@@ -1,0 +1,573 @@
+<template>
+  <div class="container">
+    <!-- LEFT PANEL: Dashboard -->
+    <div class="left-panel">
+  <!-- Member Overview -->
+      <lightning-card 
+        title="Member Overview" 
+        class="compact-card"
+      >
+      <div slot="actions">
+  </div>
+        <div class="slds-grid slds-wrap slds-p-horizontal_small slds-p-vertical_x-small">
+          <div class="slds-col slds-size_1-of-2">
+            <p><strong>Member:</strong> {dashboardData.memberName}</p>
+          </div>
+          <div class="slds-col slds-size_1-of-2">
+            <p><strong>Health Plan:</strong> {dashboardData.healthPlan}</p>
+          </div>
+          <div class="slds-col slds-size_1-of-2">
+            <p><strong>Member Phone:</strong> {dashboardData.phone}</p>
+          </div>
+          <div class="slds-col slds-size_1-of-2">
+            <p><strong>Member Email:</strong> {dashboardData.email}</p>
+          </div>
+          <div class="slds-col slds-size_1-of-2">
+            <p><strong>Enrollment Status:</strong> {dashboardData.enrollment}</p>
+          </div>
+          <div class="slds-col slds-size_1-of-2">
+            <p><strong>Plan Type:</strong> {dashboardData.plantype}</p>
+          </div>
+          <div class="slds-col slds-size_1-of-1">
+            <p><strong>Address:</strong> {dashboardData.address}</p>
+          </div>
+        </div>
+      </lightning-card>
+
+      <!-- Preferences -->
+      <lightning-card 
+        title="Preferences" 
+        class="compact-card slds-m-top_small"
+      >
+        <lightning-record-edit-form
+          object-api-name="Contact"
+          record-id={contactId}
+          onsuccess={handleSuccess}
+          onerror={handleError}
+        >
+          <div class="slds-grid slds-wrap slds-gutters_small slds-p-horizontal_small slds-p-vertical_x-small">
+            <!-- Preferred Name -->
+            <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+              <lightning-input-field
+                field-name="Preferred_Name__c"
+                variant="label-stacked"
+              ></lightning-input-field>
+            </div>
+            <!-- Preferred Phone -->
+            <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+              <lightning-input-field
+                field-name="Preferred_Phone__c"
+                variant="label-stacked"
+              ></lightning-input-field>
+            </div>
+            <!-- Preferred Email -->
+            <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+              <lightning-input-field
+                field-name="Preferred_Email__c"
+                variant="label-stacked"
+              ></lightning-input-field>
+            </div>
+            <!-- Preferred Language -->
+            <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+              <lightning-input-field
+                field-name="Preferred_Language__c"
+                variant="label-stacked"
+              ></lightning-input-field>
+            </div>
+            <!-- Save button -->
+            <div class="slds-col slds-size_1-of-1 slds-text-align_right">
+              <lightning-button
+                type="submit"
+                label="Save"
+                variant="brand"
+              ></lightning-button>
+            </div>
+          </div>
+        </lightning-record-edit-form>
+      </lightning-card>
+   
+
+  <lightning-tabset class="slds-m-top_medium slds-is-relative" >
+
+        <!-- Added Spinner -->
+        <template if:true={isLoading}>
+          <lightning-spinner 
+            alternative-text="Loading" 
+            size="large"
+            variant="base"
+          ></lightning-spinner>
+        </template>
+
+
+        <!-- RECENT INTERACTIONS -->
+        <lightning-tab label="Recent Interactions" id="interactions">
+          <!-- only show if there are any at all -->
+          <template if:true={allInteractions.length}>
+            <table class="slds-table slds-table_bordered fixedTable interactionsTable">
+              <colgroup>
+                <col style="width:15%" />
+                <col style="width:12.5%" />
+                
+                <col style="width:20%" />
+                <col style="width:15%" />
+                <col style="width:17.5%" />
+                <col style="width:20%" />
+              </colgroup>
+              <thead>
+                <tr class="slds-text-title_caps">
+                  <th scope="col" class="slds-cell-wrap">Interaction Number</th>
+                  <th>Channel</th>
+                  <th>Intent</th>
+                  
+                  <th>CSR Name</th>
+                  <th>Date</th>
+                  <th>Note</th>
+                </tr>
+              </thead>
+              <tbody>
+                <template for:each={pagedInteractions} for:item="i">
+                  <tr key={i.id}>
+                    <td>
+                      <a href={i.recordUrl} target="_blank">
+                        {i.idLabel}
+                      </a>
+                    </td>
+                    <td title={i.channel}>{i.channel}</td>
+                    <td title={i.intent}>{i.intent}</td>
+                    
+                    <td title={i.csrName}>{i.csrName}</td>
+                    <td title={i.callEndTime}>{i.callEndTime}</td>
+                    <td class="notesCell">
+                      {i.shortNotes}
+                      <template if:true={i.hasMore}>
+                        …
+                        <a
+                          href="javascript:void(0)"
+                          class="see-more"
+                          data-notes={i.fullNotes}
+                          onclick={openModal}
+                        >
+                          See more…
+                        </a>
+                      </template>
+                    </td>
+                  </tr>
+                </template>
+              </tbody>
+            </table>
+
+            <!-- simple pagination -->
+            <div class="slds-p-top_small slds-text-align_center">
+        <lightning-button 
+  label="Previous" 
+  onclick={prevPage} 
+  disabled={isFirstPage}>
+</lightning-button>
+
+        <span class="slds-m-horizontal_small">
+          Page {page} of {totalPages}
+        </span>
+
+       <lightning-button 
+  label="Next" 
+  onclick={nextPage} 
+  disabled={isLastPage}>
+</lightning-button>
+      </div>
+          </template>
+
+          <template if:false={allInteractions.length}>
+            <p class="slds-p-around_small">
+              No recent interactions found.
+            </p>
+          </template>
+        </lightning-tab>
+
+
+
+      
+        <lightning-tab label="Recent Cases" id="recentCases">
+          <template if:true={allCases.length}>
+            <table class="slds-table slds-table_bordered fixedTable casesTable">
+              <colgroup>
+                <col style="width:12%" />   <!-- Case # -->
+                <col style="width:10%" />   <!-- Intent -->
+                <col style="width:12%" />   <!-- Status -->
+                <col style="width:15%" />   <!-- CSR Name -->
+                <col style="width:17%" />   <!-- Created Date -->
+                <col style="width:34%" />   <!-- Description -->
+              </colgroup>
+              <thead>
+                <tr class="slds-text-title_caps">
+                  <th scope="col" class="slds-cell-wrap">Case Number</th>
+                  <th>Intent</th>
+                  <th>Status</th>
+                  <th>CSR Name</th>
+                  <th>Created Date</th>
+                  <th>Description</th>
+                </tr>
+              </thead>
+              <tbody>
+                <template for:each={pagedCases} for:item="c">
+                  <tr key={c.Id}>
+                    <td>
+                      <a href={c.recordUrl} target="_blank">
+                        {c.idLabel}
+                      </a>
+                    </td>
+                    <td title={c.intent}>{c.intent}</td>
+                    <td title={c.Status}>{c.Status}</td>
+                    <td title={c.Owner.Name}>{c.Owner.Name}</td>
+                    <td title={c.createdDateTime}>{c.createdDateTime}</td>
+                    <td class="notesCell">
+                      {c.shortDescription}
+                      <template if:true={c.hasMore}>
+                        … 
+                        <a
+                          class="see-more"
+                          href="javascript:void(0)"
+                          data-description={c.fullDescription}
+                          onclick={openModal}
+                        >
+                          See more…
+                        </a>
+                      </template>
+                    </td>
+                  </tr>
+                </template>
+              </tbody>
+            </table>
+
+            <div class="slds-p-top_small slds-text-align_center">
+              <lightning-button
+                label="Previous"
+                onclick={prevCasePage}
+                disabled={isFirstCasePage}
+              ></lightning-button>
+              <span class="slds-m-horizontal_small">
+                Page {casePage} of {totalCasePages}
+              </span>
+              <lightning-button
+                label="Next"
+                onclick={nextCasePage}
+                disabled={isLastCasePage}
+              ></lightning-button>
+            </div>
+          </template>
+          <template if:false={allCases.length}>
+            <p class="slds-p-around_small">No recent cases found.</p>
+          </template>
+        </lightning-tab>
+
+
+
+
+        <lightning-tab label="Card Transactions" id="transactions">
+            <!-- Purse Balance Table -->
+          <h3 class="slds-m-top_medium slds-p-around_medium">Purse balances</h3>
+          <table class="slds-table slds-table_bordered slds-table_cell-buffer">
+            <thead>
+              <tr>
+                <th>Purse</th>
+                <th>Balance</th>
+                <th>Expiration Date</th>
+              </tr>
+            </thead>
+            <tbody>
+              <template for:each={dashboardIntegrationData.purseBalance} for:item="pb">
+                <tr key={pb.purse}>
+                  <td>{pb.purse}</td>
+                  <td>{pb.balance}</td>
+                  <td>{pb.expirationDate}</td>
+                </tr>
+              </template>
+            </tbody>
+          </table>
+
+          <!-- Card Transactions Table -->
+          <h3 class="slds-m-top_medium slds-p-around_medium">Card Transactions</h3>
+          <table class="transactions-table slds-table slds-table_bordered slds-table_cell-buffer" style="width:100%">
+            <thead>
+              <tr><th>Date</th><th>Type</th><th>Merchant</th><th>Amount</th><th>Status</th></tr>
+            </thead>
+            <tbody>
+              <template for:each={pagedCardTransactions} for:item="txn">
+                <tr key={txn.id}>
+                  <td>{txn.date1}</td>
+                  <td>{txn.type}</td>
+                  <td>{txn.merchant}</td>
+                  <td>{txn.amount}</td>
+                  <td>{txn.status}</td>
+                </tr>
+              </template>
+            </tbody>
+          </table>
+          <div class="slds-p-top_small slds-text-align_center">
+          <lightning-button
+            label="Previous"
+            onclick={prevCardTxPage}
+            disabled={isFirstCardTxPage}
+          ></lightning-button>
+          <span class="slds-m-horizontal_small">
+            Page {cardTxPage} of {totalCardTxPages}
+          </span>
+          <lightning-button
+            label="Next"
+            onclick={nextCardTxPage}
+            disabled={isLastCardTxPage}
+          ></lightning-button>
+        </div>
+
+          
+        </lightning-tab>
+
+
+    
+
+        <lightning-tab label="Rewards Activity" id="rewards">
+              <!-- inside your <lightning-tab label="Rewards Activity"> -->
+    <div class="slds-p-horizontal_medium slds-p-vertical_x-small">
+      <!-- Section header -->
+      <h3 class="slds-text-title_caps">Rewards Summary</h3>
+      <!-- Back to three simple paragraphs, same styling as before -->
+      <div class="slds-grid slds-wrap slds-gutters_small slds-m-bottom_medium">
+        <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3">
+          <p><strong>Max Available:</strong> {dashboardIntegrationData.maxAvailable}</p>
+        </div>
+        <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3">
+          <p><strong>Left to Earn:</strong> {dashboardIntegrationData.leftToEarn}</p>
+        </div>
+        <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3">
+          <p><strong>Available to Spend:</strong> {dashboardIntegrationData.availableToSpend}</p>
+        </div>
+      </div>
+    </div>
+
+
+              <div class="slds-grid slds-grid_align-spread slds-p-horizontal_medium slds-p-vertical_x-small slds-m-bottom_x-small">
+      <!-- the title on the left -->
+      <h3 class="slds-text-title_caps slds-p-top_small">Rewards Activity</h3>
+      <lightning-button-group>
+        <lightning-button label="Available" variant={availableVariant} onclick={showAvailableRewards}></lightning-button>
+        <lightning-button label="Pending"   variant={pendingVariant}   onclick={showPendingRewards}></lightning-button>
+        <lightning-button label="Completed" variant={completedVariant} onclick={showCompletedRewards}></lightning-button>
+      </lightning-button-group>
+    </div>
+      <table class="slds-table slds-table_bordered fixedTable slds-m-top_x-small" style="width:100%; table-layout:fixed;">
+        <colgroup>
+          <col style="width:20%" />
+          <col style="width:50%" />
+          <col style="width:15%" />
+          <col style="width:15%" />
+        </colgroup>
+        <thead>
+          <tr class="slds-text-title_caps">
+            <th>Name</th><th>Description</th><th>Expiration Date</th><th>Rewards Amount</th>
+          </tr>
+        </thead>
+        <tbody>
+          <template for:each={pagedRewards} for:item="r">
+            <tr key={r.name}>
+              <td>{r.name}</td>
+              <td class="notesCell">
+                {r.shortDescription}
+                <template if:true={r.hasMore}>
+                  …<a href="javascript:void(0)" class="see-more" data-full={r.fullDescription} onclick={openModal}>See more…</a>
+                </template>
+              </td>
+              <td>{r.expirationDate}</td>
+              <td>{r.pointsAvailable}</td>
+            </tr>
+          </template>
+        </tbody>
+      </table>
+      <div class="slds-p-top_small slds-text-align_center">
+      <lightning-button
+        label="Previous"
+        onclick={prevRewardsPage}
+        disabled={isFirstRewardsPage}
+      ></lightning-button>
+      <span class="slds-m-horizontal_small">
+        Page {rewardsPage} of {totalRewardsPages}
+      </span>
+      <lightning-button
+        label="Next"
+        onclick={nextRewardsPage}
+        disabled={isLastRewardsPage}
+      ></lightning-button>
+    </div>
+
+
+
+              <!-- Recent Reward Activity -->
+              <h3 class="slds-m-top_large slds-p-around_medium slds-text-title_caps">Recent Activity</h3>
+    <table class="slds-table slds-table_bordered fixedTable" style="width:100%">
+      <thead>
+        <tr class="slds-text-title_caps">
+          <th>Date</th><th>Status</th><th>Description</th><th>Amount</th>
+        </tr>
+      </thead>
+      <tbody>
+        <template for:each={pagedRecentRewards} for:item="ra">
+          <tr key={ra.date1}>
+            <td>{ra.date1}</td>
+            <td>{ra.status}</td>
+            <td>{ra.description}</td>
+            <td>{ra.amount}</td>
+          </tr>
+        </template>
+      </tbody>
+    </table>
+    <div class="slds-p-top_small slds-text-align_center">
+      <lightning-button
+        label="Previous"
+        onclick={prevRecentRewardsPage}
+        disabled={isFirstRecentRewardsPage}
+      ></lightning-button>
+      <span class="slds-m-horizontal_small">
+        Page {recentRewardsPage} of {totalRecentRewardsPages}
+      </span>
+      <lightning-button
+        label="Next"
+        onclick={nextRecentRewardsPage}
+        disabled={isLastRecentRewardsPage}
+      ></lightning-button>
+    </div>
+
+
+        </lightning-tab>
+    
+
+        <lightning-tab label="Card Maintenance" id="maintenance">
+<!-- Status Check Button and Display -->
+<div class="status-row slds-m-bottom_small slds-p-horizontal_small slds-grid slds-wrap slds-grid_vertical-align-center slds-text-align_left">
+  <lightning-button
+    class="slds-button slds-button_brand status-btn-raw"
+    label="Check Status"
+    onclick={checkCardStatus}
+    variant="brand"
+    disabled={checkingStatus}>
+  </lightning-button>
+
+  <span class="slds-m-left_medium" aria-live="polite">
+    <strong>{cardStatus}</strong>
+  </span>
+</div>
+
+
+    <!-- Accordion Sections -->
+    <lightning-accordion allow-multiple-sections-open>
+      
+      <!-- ─── Activate Card ─── -->
+      <lightning-accordion-section name="activate" label="Activate Card">
+        <div class="slds-p-around_small">
+          <lightning-input
+            type="text"
+            name="activateLast4"
+            label="Enter last 4 digits"
+            value={activateLast4}
+            onchange={handleActivateInput}
+            maxlength="4">
+          </lightning-input>
+          <div class="slds-text-align_right slds-m-top_small">
+            <lightning-button
+              label="Activate"
+              variant="brand"
+              onclick={confirmActivate}
+              disabled={disableActivate}>
+            </lightning-button>
+          </div>
+        </div>
+      </lightning-accordion-section>
+
+      <!-- ─── Freeze / Unfreeze ─── -->
+      <lightning-accordion-section name="freeze" label={freezeLabel}>
+        <div class="slds-p-around_small">
+          <lightning-input
+            type="toggle"
+            label={freezeLabel}
+            checked={isFrozen}
+            onchange={openFreezeModal}>
+          </lightning-input>
+        </div>
+      </lightning-accordion-section>
+    </lightning-accordion>
+
+    <!-- Freeze Confirmation Modal -->
+    <template if:true={showFreezeModal}>
+      <section role="dialog" tabindex="-1" class="slds-modal slds-fade-in-open">
+        <div class="slds-modal__container">
+          <header class="slds-modal__header">
+            <h2 class="slds-text-heading_medium">{freezeLabel} Confirmation</h2>
+          </header>
+          <div class="slds-modal__content slds-p-around_medium">
+            <p>Are you sure you want to {freezeLabel}?</p>
+          </div>
+          <footer class="slds-modal__footer">
+            <lightning-button label="Cancel" onclick={closeFreezeModal}></lightning-button>
+            <lightning-button
+              label={freezeLabel}
+              variant="brand"
+              onclick={confirmFreezeToggle}>
+            </lightning-button>
+          </footer>
+        </div>
+      </section>
+      <div class="slds-backdrop slds-backdrop_open"></div>
+    </template>
+
+        </lightning-tab>
+
+
+  </lightning-tabset>
+  
+  
+
+
+
+
+</div>
+    <!-- RIGHT PANEL: Standard Case Create Form -->
+    <div class="right-panel">
+      <c-notes-section record-id={recordId}
+      object-api-name={objectApiName}></c-notes-section>
+    </div>
+    </div>
+
+  <template if:true={isModalOpen}>
+  <section
+    role="dialog"
+    tabindex="-1"
+    class="slds-modal slds-fade-in-open"
+    aria-labelledby="modal-heading"
+  >
+    <div class="slds-modal__container">
+      <header class="slds-modal__header">
+        <!-- dynamic title -->
+        <h2 id="modal-heading" class="slds-text-heading_medium">
+          {modalTitle}
+        </h2>
+        <button
+          class="slds-button slds-button_icon slds-modal__close"
+          title="Close"
+          onclick={closeModal}
+        >
+          <lightning-icon icon-name="utility:close" size="small"></lightning-icon>
+          <span class="slds-assistive-text">Close</span>
+        </button>
+      </header>
+      <div class="slds-modal__content slds-p-around_medium">
+        <div style="white-space: pre-wrap;">
+          {modalContent}
+        </div>
+      </div>
+      <footer class="slds-modal__footer">
+        <lightning-button label="Close" onclick={closeModal}></lightning-button>
+      </footer>
+    </div>
+  </section>
+  <div class="slds-backdrop slds-backdrop_open"></div>
+</template>
+
+
+</template>

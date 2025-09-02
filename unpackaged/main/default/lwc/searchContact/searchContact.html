@@ -1,0 +1,52 @@
+<template>
+  <lightning-card title="Search Contact" icon-name="standard:contact">
+    <div class="slds-p-around_medium">
+      <!-- Search Form -->
+      <lightning-input 
+        label="First Name" 
+        value={firstName} 
+        onchange={handleFirstNameChange} 
+        class="slds-m-bottom_small">
+      </lightning-input>
+      <lightning-input 
+        label="Last Name" 
+        value={lastName} 
+        onchange={handleLastNameChange} 
+        class="slds-m-bottom_small">
+      </lightning-input>
+      <lightning-input 
+        label="Zip Code" 
+        value={zipCode} 
+        onchange={handleZipCodeChange} 
+        class="slds-m-bottom_small">
+      </lightning-input>
+      <lightning-button 
+        variant="brand" 
+        label="Search" 
+        onclick={handleSearch} 
+        class="slds-m-top_small">
+      </lightning-button>
+    </div>
+
+    <!-- Search Results -->
+    <template if:true={contacts}>
+      <template if:true={contacts.length}>
+        <ul class="slds-list_dotted slds-p-around_medium">
+          <template for:each={contacts} for:item="contact">
+            <li key={contact.Id} class="slds-list__item">
+              <button 
+                class="slds-button slds-button_neutral" 
+                data-id={contact.Id}
+                onclick={handleContactClick}>
+                {contact.Name} ({contact.Phone})
+              </button>
+            </li>
+          </template>
+        </ul>
+      </template>
+      <template if:true={noResults}>
+        <p>No results found.</p>
+      </template>
+    </template>
+  </lightning-card>
+</template>

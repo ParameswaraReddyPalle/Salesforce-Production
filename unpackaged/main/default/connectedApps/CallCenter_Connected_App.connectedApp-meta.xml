@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ConnectedApp xmlns="http://soap.sforce.com/2006/04/metadata">
+    <attributes>
+        <formula>&#39;arn:aws:iam::759215193824:saml-provider/SalesforceServiceVoiceIdp&#39; &amp; &#39;,&#39; &amp; &#39;arn:aws:iam::759215193824:role/CallCenter-SAMLRole&#39;</formula>
+        <key>https://aws.amazon.com/SAML/Attributes/Role</key>
+    </attributes>
+    <attributes>
+        <formula>$User.Alias &amp; &#39;@&#39; &amp; $User.Id &amp; &#39;@&#39; &amp; $Organization.Id</formula>
+        <key>https://aws.amazon.com/SAML/Attributes/RoleSessionName</key>
+    </attributes>
+    <contactEmail>ppalle@sunnybenefits.com</contactEmail>
+    <description>Connection for Service Cloud Voice</description>
+    <label>CallCenter Connected App</label>
+    <samlConfig>
+        <acsUrl>https://signin.aws.amazon.com/saml</acsUrl>
+        <entityUrl>CallCenter</entityUrl>
+        <samlIdpSLOBindingEnum>RedirectBinding</samlIdpSLOBindingEnum>
+        <samlNameIdFormat>Persistent</samlNameIdFormat>
+        <samlSigningAlgoType>SHA1</samlSigningAlgoType>
+        <samlSloUrl>https://CallCenter00DHs00000HI1V1.my.connect.aws/logout</samlSloUrl>
+        <samlSubjectType>PersistentId</samlSubjectType>
+    </samlConfig>
+</ConnectedApp>

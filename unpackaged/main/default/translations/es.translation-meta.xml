@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Translations xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customApplications>
+        <label><!-- Client Portal --></label>
+        <name>Client_Portal</name>
+    </customApplications>
+    <customApplications>
+        <label><!-- Client Services --></label>
+        <name>Client_Services</name>
+    </customApplications>
+    <customApplications>
+        <label><!-- Issue Management --></label>
+        <name>Issue_Management</name>
+    </customApplications>
+    <customApplications>
+        <label><!-- Sales --></label>
+        <name>Sales</name>
+    </customApplications>
+    <customLabels>
+        <label>Le estamos conectando con un agente en vivo para ayudarle. Su tiempo de espera estimado es de {0} minutos.</label>
+        <name>EM_Chat_ChatBody_EstimatedWaitTimeInMinute_04IHs000000svg4_1908860</name>
+    </customLabels>
+    <customLabels>
+        <label>Le estamos conectando con un agente en vivo para ayudarle. Su tiempo de espera estimado es de {0} minutos.</label>
+        <name>EM_Chat_ChatBody_EstimatedWaitTimeInMinutes_04IHs000000svg4_5618101</name>
+    </customLabels>
+    <customLabels>
+        <label>Lo sentimos, todos nuestros agentes están ocupados. Vuelva a intentarlo en breve, consulte nuestras preguntas frecuentes para obtener respuestas rápidas o llame al 1-888-338-2120.</label>
+        <name>EM_Chat_ChatBody_NotRoutedToAgentRoutingResult_04IHs000000svg4_8431130</name>
+    </customLabels>
+    <customLabels>
+        <label>Kaiser Permanente rewards chat</label>
+        <name>EM_Container_Base_DefaultHeaderText_04IHs000000svg4_3179695</name>
+    </customLabels>
+    <customLabels>
+        <label>-</label>
+        <name>EM_Container_Base_ParticipantLeaveText_04IHs000000svg4_2224194</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- EM_Container_Base_SystemMessageTransferRequestSuccess_04IHs000000svg4_7229886 --></label>
+        <name>EM_Container_Base_SystemMessageTransferRequestSuccess_04IHs000000svg4_7229886</name>
+    </customLabels>
+    <customLabels>
+        <label><!-- LA_Chat_ExtendedHeader_ChatStateHeaderGreeting_04IHs000000svfB_7331320 --></label>
+        <name>LA_Chat_ExtendedHeader_ChatStateHeaderGreeting_04IHs000000svfB_7331320</name>
+    </customLabels>
+    <customTabs>
+        <label><!-- MobileLanding --></label>
+        <name>MobileLanding</name>
+    </customTabs>
+    <flowDefinitions>
+        <flows />
+        <fullName>Assign_Member_Case_to_Tier_2</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows />
+        <fullName>Case_on_create_before_insert</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows />
+        <fullName>Check_agent_Queue_Availability</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows>
+            <screens>
+                <fields>
+                    <name>text_area</name>
+                </fields>
+                <name>Greet_Caller</name>
+            </screens>
+        </flows>
+        <fullName>Greet_Message</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows />
+        <fullName>IM_Case_Clone</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows />
+        <fullName>MessagingInFlow</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows />
+        <fullName>Route_from_Cindy_Enhanced</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows />
+        <fullName>Route_from_Cindy_Navitus</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows />
+        <fullName>Route_to_Cindy_Enhanced</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows />
+        <fullName>Route_to_Cindy_Navitus</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows />
+        <fullName>VoiceCall_Before_Update_Operation</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows />
+        <fullName>VoiceCall_Contact_Screen_Pop</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows>
+            <choices>
+                <name>S_312a91dd_3e43_47f7_afb2_4ac9117e6d36</name>
+            </choices>
+            <choices>
+                <name>S_ca3b1f93_c313_4ad9_b819_2a73a3657b27</name>
+            </choices>
+            <choices>
+                <name>S_cb61e9eb_c4c6_406b_8923_64ab55def99e</name>
+            </choices>
+            <choices>
+                <name>S_cc76c18f_fbe4_473b_8d79_632aef3680f7</name>
+            </choices>
+            <choices>
+                <name>S_fee005d6_ac8e_49b3_a4e2_f8195e2ec3aa</name>
+            </choices>
+            <screens>
+                <fields>
+                    <name>q_4c6221d7_0818_4c97_8387_5fa5903e5a01</name>
+                </fields>
+                <fields>
+                    <name>q_ee06a7c0_c2e1_423a_8f41_6a5bc43dfa7b</name>
+                </fields>
+                <name>surveyQuestionPage</name>
+            </screens>
+            <textTemplates>
+                <name>thankYouDescriptionTextTemplate</name>
+            </textTemplates>
+            <textTemplates>
+                <name>thankYouLabelTextTemplate</name>
+            </textTemplates>
+        </flows>
+        <fullName>customer_satisfaction</fullName>
+    </flowDefinitions>
+    <flowDefinitions>
+        <flows>
+            <screens>
+                <fields>
+                    <name>q_acbfa2ed_f880_4e9e_9e52_279504714fb6</name>
+                </fields>
+                <fields>
+                    <name>q_c4a2ec2a_ac9f_4f01_832f_8c2a4b92bd77</name>
+                </fields>
+                <name>surveyQuestionPage</name>
+            </screens>
+            <textTemplates>
+                <name>thankYouDescriptionTextTemplate</name>
+            </textTemplates>
+            <textTemplates>
+                <name>thankYouLabelTextTemplate</name>
+            </textTemplates>
+        </flows>
+        <fullName>net_promoter_score</fullName>
+    </flowDefinitions>
+    <quickActions>
+        <label><!-- Follow Up --></label>
+        <name>Follow_Up</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Guest Community Case --></label>
+        <name>GuestCommunityCase</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- LogACall --></label>
+        <name>LogACall</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- NewAccount --></label>
+        <name>NewAccount</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- NewCase --></label>
+        <name>NewCase</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- New Community Case --></label>
+        <name>NewCommunityCase</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- NewContact --></label>
+        <name>NewContact</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- NewEvent --></label>
+        <name>NewEvent</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- NewGroup --></label>
+        <name>NewGroup</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- NewLead --></label>
+        <name>NewLead</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- NewOpportunity --></label>
+        <name>NewOpportunity</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- NewTask --></label>
+        <name>NewTask</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Snapins_Contact_PrechatQuickAction_08hHs000000sdXx_1749675616418 --></label>
+        <name>Snapins_Contact_PrechatQuickAction_08hHs000000sdXx_1749675616418</name>
+    </quickActions>
+</Translations>

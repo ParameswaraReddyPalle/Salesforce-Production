@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Outbound_Email_Should_Not_User</fullName>
+    <active>true</active>
+    <description>OutBound Email should not be from personal email.</description>
+    <errorConditionFormula>FromAddress &lt;&gt; &#39;customerservice@reward-support.com&#39; &amp;&amp;
+FromAddress &lt;&gt; &#39;clientservices@reward-support.com&#39; &amp;&amp;
+FromAddress &lt;&gt; &#39;service@sunnybenefits.com&#39; &amp;&amp;
+FromAddress &lt;&gt; &#39;mthangavel@sunnybenefits.com&#39;</errorConditionFormula>
+    <errorDisplayField>ValidatedFromAddress</errorDisplayField>
+    <errorMessage>Outbound Email Should be from Generic Email, No individual Emails are permitted.</errorMessage>
+</ValidationRule>

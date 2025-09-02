@@ -1,0 +1,468 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Category__c</fullName>
+    <inlineHelpText>List Based on the Product Selected</inlineHelpText>
+    <label>Category</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Product__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Collateral  Communication</fullName>
+                <default>false</default>
+                <label>Collateral  Communication</label>
+            </value>
+            <value>
+                <fullName>Catalog</fullName>
+                <default>false</default>
+                <label>Catalog</label>
+            </value>
+            <value>
+                <fullName>Card</fullName>
+                <default>false</default>
+                <label>Card</label>
+            </value>
+            <value>
+                <fullName>App Display Issue</fullName>
+                <default>false</default>
+                <label>App Display Issue</label>
+            </value>
+            <value>
+                <fullName>Online Order</fullName>
+                <default>false</default>
+                <label>Online Order</label>
+            </value>
+            <value>
+                <fullName>Access Issue</fullName>
+                <default>false</default>
+                <label>Access Issue</label>
+            </value>
+            <value>
+                <fullName>Card Decline</fullName>
+                <default>false</default>
+                <label>Card Decline</label>
+            </value>
+            <value>
+                <fullName>Retailer.com Order</fullName>
+                <default>false</default>
+                <label>Retailer.com Order</label>
+            </value>
+            <value>
+                <fullName>In-Store Purchase</fullName>
+                <default>false</default>
+                <label>In-Store Purchase</label>
+            </value>
+            <value>
+                <fullName>In-Office Flex Purchase</fullName>
+                <default>false</default>
+                <label>In-Office Flex Purchase</label>
+            </value>
+            <value>
+                <fullName>Fraud</fullName>
+                <default>false</default>
+                <label>Fraud</label>
+            </value>
+            <value>
+                <fullName>APL Management</fullName>
+                <default>false</default>
+                <label>APL Management</label>
+            </value>
+            <value>
+                <fullName>Setup</fullName>
+                <default>false</default>
+                <label>Setup</label>
+            </value>
+            <value>
+                <fullName>Data Breach/Privacy</fullName>
+                <default>false</default>
+                <label>Data Breach/Privacy</label>
+            </value>
+            <value>
+                <fullName>Down</fullName>
+                <default>false</default>
+                <label>Down</label>
+            </value>
+            <value>
+                <fullName>Latency</fullName>
+                <default>false</default>
+                <label>Latency</label>
+            </value>
+            <value>
+                <fullName>Scanner</fullName>
+                <default>false</default>
+                <label>Scanner</label>
+            </value>
+            <value>
+                <fullName>Available Funds</fullName>
+                <default>false</default>
+                <label>Available Funds</label>
+            </value>
+            <value>
+                <fullName>Member Search/Authentication</fullName>
+                <default>false</default>
+                <label>Member Search/Authentication</label>
+            </value>
+            <value>
+                <fullName>Cardholder Information</fullName>
+                <default>false</default>
+                <label>Cardholder Information</label>
+            </value>
+            <value>
+                <fullName>Find a Store</fullName>
+                <default>false</default>
+                <label>Find a Store</label>
+            </value>
+            <value>
+                <fullName>Authentication</fullName>
+                <default>false</default>
+                <label>Authentication</label>
+            </value>
+            <value>
+                <fullName>Call Routing</fullName>
+                <default>false</default>
+                <label>Call Routing</label>
+            </value>
+            <value>
+                <fullName>Member Information</fullName>
+                <default>false</default>
+                <label>Member Information</label>
+            </value>
+            <value>
+                <fullName>Cards</fullName>
+                <default>false</default>
+                <label>Cards</label>
+            </value>
+            <value>
+                <fullName>Transaction Information Issue</fullName>
+                <default>false</default>
+                <label>Transaction Information Issue</label>
+            </value>
+            <value>
+                <fullName>IVR Data</fullName>
+                <default>false</default>
+                <label>IVR Data</label>
+            </value>
+            <value>
+                <fullName>Database</fullName>
+                <default>false</default>
+                <label>Database</label>
+            </value>
+            <value>
+                <fullName>Reporting</fullName>
+                <default>false</default>
+                <label>Reporting</label>
+            </value>
+            <value>
+                <fullName>Configuration</fullName>
+                <default>false</default>
+                <label>Configuration</label>
+            </value>
+            <value>
+                <fullName>Files</fullName>
+                <default>false</default>
+                <label>Files</label>
+            </value>
+            <value>
+                <fullName>Testing Programs</fullName>
+                <default>false</default>
+                <label>Testing Programs</label>
+            </value>
+            <value>
+                <fullName>Tableau</fullName>
+                <default>false</default>
+                <label>Tableau</label>
+            </value>
+            <value>
+                <fullName>Cantey</fullName>
+                <default>false</default>
+                <label>Cantey</label>
+            </value>
+            <value>
+                <fullName>Salesforce</fullName>
+                <default>false</default>
+                <label>Salesforce</label>
+            </value>
+            <value>
+                <fullName>Eligibility</fullName>
+                <default>false</default>
+                <label>Eligibility</label>
+            </value>
+            <value>
+                <fullName>Offer Not Available</fullName>
+                <default>false</default>
+                <label>Offer Not Available</label>
+            </value>
+            <value>
+                <fullName>Offer Not Applied</fullName>
+                <default>false</default>
+                <label>Offer Not Applied</label>
+            </value>
+            <value>
+                <fullName>Chat</fullName>
+                <default>false</default>
+                <label>Chat</label>
+            </value>
+            <value>
+                <fullName>CMS</fullName>
+                <default>false</default>
+                <label>CMS</label>
+            </value>
+            <value>
+                <fullName>Transaction Information</fullName>
+                <default>false</default>
+                <label>Transaction Information</label>
+            </value>
+            <value>
+                <fullName>Portal Display Issue</fullName>
+                <default>false</default>
+                <label>Portal Display Issue</label>
+            </value>
+            <value>
+                <fullName>CRM Down</fullName>
+                <default>false</default>
+                <label>CRM Down</label>
+            </value>
+            <value>
+                <fullName>CRM Setup</fullName>
+                <default>false</default>
+                <label>CRM Setup</label>
+            </value>
+            <value>
+                <fullName>Collateral Eligibility</fullName>
+                <default>false</default>
+                <label>Collateral Eligibility</label>
+            </value>
+            <value>
+                <fullName>CRM Reporting</fullName>
+                <default>false</default>
+                <label>CRM Reporting</label>
+            </value>
+            <value>
+                <fullName>APL Management  (Medline)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>APL Management  (Medline)</label>
+            </value>
+            <value>
+                <fullName>Collateral Communication</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Collateral Communication</label>
+            </value>
+            <value>
+                <fullName>Data Breach</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Data Breach</label>
+            </value>
+            <value>
+                <fullName>Display Issue</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Display Issue</label>
+            </value>
+            <value>
+                <fullName>In-Office Visa Purchase</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>In-Office Visa Purchase</label>
+            </value>
+            <value>
+                <fullName>In-Store Visa Purchase</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>In-Store Visa Purchase</label>
+            </value>
+            <value>
+                <fullName>Retailer.com Visa Order</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Retailer.com Visa Order</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Collateral</controllingFieldValue>
+            <valueName>Collateral  Communication</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Collateral</controllingFieldValue>
+            <valueName>Catalog</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Collateral</controllingFieldValue>
+            <valueName>Card</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Collateral</controllingFieldValue>
+            <controllingFieldValue>Filtered Spend</controllingFieldValue>
+            <valueName>Setup</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Collateral</controllingFieldValue>
+            <controllingFieldValue>Filtered Spend</controllingFieldValue>
+            <valueName>Eligibility</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CRM</controllingFieldValue>
+            <valueName>Available Funds</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CRM</controllingFieldValue>
+            <valueName>Member Search/Authentication</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CRM</controllingFieldValue>
+            <valueName>Cardholder Information</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CRM</controllingFieldValue>
+            <controllingFieldValue>Sunny App</controllingFieldValue>
+            <controllingFieldValue>Sunny Portal</controllingFieldValue>
+            <valueName>Find a Store</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CRM</controllingFieldValue>
+            <valueName>Transaction Information Issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CRM</controllingFieldValue>
+            <valueName>Chat</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CRM</controllingFieldValue>
+            <valueName>CRM Down</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CRM</controllingFieldValue>
+            <valueName>CRM Setup</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Filtered Spend</controllingFieldValue>
+            <valueName>Card Decline</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Filtered Spend</controllingFieldValue>
+            <valueName>Retailer.com Order</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Filtered Spend</controllingFieldValue>
+            <valueName>In-Store Purchase</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Filtered Spend</controllingFieldValue>
+            <valueName>In-Office Flex Purchase</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Filtered Spend</controllingFieldValue>
+            <valueName>Fraud</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Filtered Spend</controllingFieldValue>
+            <valueName>APL Management</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Filtered Spend</controllingFieldValue>
+            <controllingFieldValue>Sunny App</controllingFieldValue>
+            <controllingFieldValue>Sunny Portal</controllingFieldValue>
+            <valueName>Data Breach/Privacy</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sunny App</controllingFieldValue>
+            <valueName>App Display Issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sunny App</controllingFieldValue>
+            <controllingFieldValue>Sunny Portal</controllingFieldValue>
+            <valueName>Online Order</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sunny App</controllingFieldValue>
+            <controllingFieldValue>Sunny Portal</controllingFieldValue>
+            <valueName>Access Issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sunny App</controllingFieldValue>
+            <controllingFieldValue>Sunny Portal</controllingFieldValue>
+            <valueName>Down</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sunny App</controllingFieldValue>
+            <controllingFieldValue>Sunny Portal</controllingFieldValue>
+            <valueName>Latency</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sunny App</controllingFieldValue>
+            <valueName>Scanner</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sunny Portal</controllingFieldValue>
+            <valueName>Portal Display Issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Internal Systems</controllingFieldValue>
+            <valueName>Database</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Internal Systems</controllingFieldValue>
+            <valueName>Reporting</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Internal Systems</controllingFieldValue>
+            <valueName>Configuration</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Internal Systems</controllingFieldValue>
+            <valueName>Files</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Internal Systems</controllingFieldValue>
+            <valueName>Testing Programs</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Internal Systems</controllingFieldValue>
+            <valueName>Tableau</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Internal Systems</controllingFieldValue>
+            <valueName>Cantey</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Internal Systems</controllingFieldValue>
+            <valueName>Salesforce</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Internal Systems</controllingFieldValue>
+            <valueName>CMS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IVR</controllingFieldValue>
+            <valueName>Authentication</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IVR</controllingFieldValue>
+            <valueName>Call Routing</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IVR</controllingFieldValue>
+            <valueName>Member Information</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IVR</controllingFieldValue>
+            <valueName>Cards</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IVR</controllingFieldValue>
+            <valueName>IVR Data</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IVR</controllingFieldValue>
+            <valueName>Transaction Information</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

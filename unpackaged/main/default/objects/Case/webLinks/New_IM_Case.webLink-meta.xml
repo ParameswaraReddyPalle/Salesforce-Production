@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebLink xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>New_IM_Case</fullName>
+    <availability>online</availability>
+    <description>This will create a new IM case. By default maps the current case with Tier_2_Case__c of new IM Case</description>
+    <displayType>link</displayType>
+    <encodingKey>UTF-8</encodingKey>
+    <height>600</height>
+    <linkType>url</linkType>
+    <masterLabel>New IM Case</masterLabel>
+    <openType>sidebar</openType>
+    <protected>false</protected>
+    <url>https://sunnybenefits1.lightning.force.com/lightning/o/Case/new?recordTypeId=012Hs000000wz5OIAQ&amp;defaultFieldValues=Tier_2_Case__c={!Case.Id},Member__c={!Case.ContactId}</url>
+</WebLink>

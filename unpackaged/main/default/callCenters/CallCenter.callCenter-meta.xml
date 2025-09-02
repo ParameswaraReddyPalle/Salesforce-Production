@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CallCenter xmlns="http://soap.sforce.com/2006/04/metadata">
+    <adapterUrl>/hvcc/amz/index.html</adapterUrl>
+    <customSettings>{&quot;reqTimeout&quot;:&quot;5000&quot;,&quot;reqStandbyUrl&quot;:&quot;https://domain:port/softphone&quot;,&quot;reqCallCenterType&quot;:&quot;SCVBYOT&quot;,&quot;reqSoftphoneHeight&quot;:&quot;300&quot;,&quot;reqUseApi&quot;:&quot;true&quot;,&quot;reqSoftphoneWidth&quot;:&quot;500&quot;,&quot;reqSalesforceCompatibilityMode&quot;:&quot;Lightning&quot;}</customSettings>
+    <displayName>CallCenter</displayName>
+    <displayNameLabel>Display Name</displayNameLabel>
+    <internalNameLabel>Internal Name</internalNameLabel>
+    <sections>
+        <items>
+            <label>CTI Adapter URL</label>
+            <name>reqAdapterUrl</name>
+            <value>/hvcc/amz/index.html</value>
+        </items>
+        <items>
+            <label>Use CTI API</label>
+            <name>reqUseApi</name>
+            <value>true</value>
+        </items>
+        <items>
+            <label>Softphone Height</label>
+            <name>reqSoftphoneHeight</name>
+            <value>300</value>
+        </items>
+        <items>
+            <label>Softphone Width</label>
+            <name>reqSoftphoneWidth</name>
+            <value>500</value>
+        </items>
+        <items>
+            <label>Salesforce Compatibility Mode</label>
+            <name>reqSalesforceCompatibilityMode</name>
+            <value>Lightning</value>
+        </items>
+        <label>General Information</label>
+        <name>reqGeneralInfo</name>
+    </sections>
+    <sections>
+        <items>
+            <label>Telephony Provider</label>
+            <name>reqTelephonyProvider</name>
+            <value>AMAZON_CONNECT</value>
+        </items>
+        <items>
+            <label>Instance Name</label>
+            <name>reqInstanceName</name>
+            <value>CallCenter00DHs00000HI1V1</value>
+        </items>
+        <items>
+            <label>Relay State</label>
+            <name>reqRelayState</name>
+            <value>https://us-east-1.console.aws.amazon.com/connect/federate/7dbc04a9-aaf1-4a0c-a798-35fdc3fd2dce</value>
+        </items>
+        <items>
+            <label>Identity URL</label>
+            <name>reqIdentityUrl</name>
+            <value>https://sunnybenefits1.my.salesforce.com/idp/login?app=0spHs000000oMGC</value>
+        </items>
+        <items>
+            <label>Telephony Integration Certificate</label>
+            <name>reqTelephonyIntegrationCertificate</name>
+            <value>-----BEGIN CERTIFICATE-----
+MIIDmTCCAoGgAwIBAgIJVKFtWDSJYEVbMA0GCSqGSIb3DQEBBQUAMIGCMQswCQYD
+VQQGEwJVUzELMAkGA1UECBMCQ0ExFjAUBgNVBAcTDVNhbiBGcmFuY2lzY28xFzAV
+BgNVBAoTDnNhbGVzZm9yY2UuY29tMRswGQYDVQQDExJ3d3cuc2FsZXNmb3JjZS5j
+b20xGDAWBgNVBAsTDzAwREhzMDAwMDBISTFWMTAeFw0yNTA2MjQxNDE5MDlaFw0y
+NjA2MjQxNDE5MDlaMIGCMQswCQYDVQQGEwJVUzELMAkGA1UECBMCQ0ExFjAUBgNV
+BAcTDVNhbiBGcmFuY2lzY28xFzAVBgNVBAoTDnNhbGVzZm9yY2UuY29tMRswGQYD
+VQQDExJ3d3cuc2FsZXNmb3JjZS5jb20xGDAWBgNVBAsTDzAwREhzMDAwMDBISTFW
+MTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAJ7U22DXx/zOYi/+wQ52
+ahKgLW63XcyPxXiBxEEC57fE/wSrHxfa9p68RYZz/Yl0WBsH9j4u7CudYSwmp8/V
+YwpTkfrZHccicC2aiDe4pgAWktSnAKgvmI/SLhNS9rNq/jvUXm6mUg2xQvpE3VJz
+qRALAhI5AETnyJqskbzA9xTjOMWaKMG3KNXLc1OfshIxZpsclKxPp4vsfEbJ5VBZ
+o7syHWioWUXCN4oVEQ17DpHpAjqtuw+8dtiWq4VGeGvv0hlV1jB2oB09JUUWV2CQ
+BuZ3KagXllyx3wpZH2Caz9pW8OH6Jo8V11FxfUjqnUJ/EOdjk6yhnxKUR6bO5aWn
+HRUCAwEAAaMQMA4wDAYDVR0TBAUwAwEB/zANBgkqhkiG9w0BAQUFAAOCAQEAKJ7u
+agObpNWWrAM4EjKtodEornUZ3ajT8iIpxjjQPddjq0FyWpaniddmto8YfDLIMODb
+WQJc466jPAQF1XWOhNv+AGPq0zi8L/tU49btgj/W4pdZHvi6hmcQeuR3ZtNETHvh
+0Xomdz94uiodV7tDmIzJlMWujIh25HNT+sw9xhnYi6RxDU3rJVHzkb9MckOp2phY
+tuq8Tn1BTaGzTc2audnsyvrgBxjqb0Y0phe9gkq0DORdPXCh7d3dVHrDYFoUAZyy
+zU8rc+45jQOOyG3GYSgPiqmS9RMyKVyauq1kr5+3KjCNls17TsX09qRT+yDTSwtZ
+tCygKS3QQVf8hURXmw==
+-----END CERTIFICATE-----</value>
+        </items>
+        <items>
+            <label>Region</label>
+            <name>reqRegion</name>
+            <value>us-east-1</value>
+        </items>
+        <items>
+            <label>Connected App Id</label>
+            <name>reqConnectedAppId</name>
+            <value>0H4Hs000000wbhT</value>
+        </items>
+        <items>
+            <label>Instance Id</label>
+            <name>reqInstanceId</name>
+            <value>7dbc04a9-aaf1-4a0c-a798-35fdc3fd2dce</value>
+        </items>
+        <items>
+            <label>Instance Service Role</label>
+            <name>reqInstanceServiceRole</name>
+            <value>arn:aws:iam::759215193824:role/aws-service-role/connect.amazonaws.com/AWSServiceRoleForAmazonConnect_29VoQcpvnN8xQmXIkWD3</value>
+        </items>
+        <items>
+            <label>Settings Relay State</label>
+            <name>reqSettingsRelayState</name>
+            <value>https://us-east-1.console.aws.amazon.com/connect/federate/7dbc04a9-aaf1-4a0c-a798-35fdc3fd2dce</value>
+        </items>
+        <items>
+            <label>Stack Id</label>
+            <name>reqStackId</name>
+            <value>arn:aws:cloudformation:us-east-1:759215193824:stack/CallCenter-SCVBYOAContactCenterStack/a4ea0620-40a4-11f0-891d-12f82dc1ff2b</value>
+        </items>
+        <items>
+            <label>Instance Recording Role</label>
+            <name>reqInstanceRecordingRole</name>
+            <value>arn:aws:iam::759215193824:role/CallCenter-ConnectCallRole</value>
+        </items>
+        <items>
+            <label>Telephony Integration Keypair Expiration Date</label>
+            <name>reqTelephonyIntegrationKeyPairExpDate</name>
+            <value>24/06/2026 14:19:04</value>
+        </items>
+        <items>
+            <label>Rest API Connected App Id</label>
+            <name>reqRestApiConnectedAppId</name>
+            <value>0H4Hs000000wbhU</value>
+        </items>
+        <items>
+            <label>Salesforce ApiVersion</label>
+            <name>reqAppApiVersion</name>
+            <value>63.0</value>
+        </items>
+        <items>
+            <label>Trusted Role ARN</label>
+            <name>reqTrustedRoleARN</name>
+            <value>arn:aws:iam::759215193824:role/ProvisioningRole</value>
+        </items>
+        <items>
+            <label>Universal Call Recording Access</label>
+            <name>reqUniversalCallRecordingAccess</name>
+            <value>false</value>
+        </items>
+        <items>
+            <label>Presence Sync Status Access</label>
+            <name>reqPresenceStatusSyncAccess</name>
+            <value>true</value>
+        </items>
+        <items>
+            <label>Unified Routing Enabled</label>
+            <name>reqUnifiedRoutingEnabled</name>
+            <value>false</value>
+        </items>
+        <items>
+            <label>Quick Connect for Omni Flow Transfer Id</label>
+            <name>reqTransferTargetForOmniFlowTransfer</name>
+            <value>arn:aws:connect:us-east-1:759215193824:instance/7dbc04a9-aaf1-4a0c-a798-35fdc3fd2dce/transfer-destination/f575065d-2dd6-460a-88b7-c9606e7755ec</value>
+        </items>
+        <items>
+            <label>Quick Connect for Omni Flow Transfer</label>
+            <name>reqTransferTargetForOmniFlowTransferDisplayName</name>
+            <value>Quick Connect for Omni-Channel Flow Transfers</value>
+        </items>
+        <items>
+            <label>Cloud Formation template version</label>
+            <name>reqVersion</name>
+            <value>18.0</value>
+        </items>
+        <items>
+            <label>Last imported routing settings from vendor</label>
+            <name>lastImportedRoutingSettingsFromVendorDate</name>
+            <value>1756820308738</value>
+        </items>
+        <label>Service Voice Settings</label>
+        <name>reqHvcc</name>
+    </sections>
+    <version>18</version>
+</CallCenter>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Rewards__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Indicates whether the customer is providing a rewards program to at least some member of the group</description>
+    <inlineHelpText>If this setting is checked, it means that at least some members of this group will have access a to rewards program.  Members will be presented with tasks or actions to complete in order to receive rewards dollars or sweepstakes entries.</inlineHelpText>
+    <label>Rewards</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

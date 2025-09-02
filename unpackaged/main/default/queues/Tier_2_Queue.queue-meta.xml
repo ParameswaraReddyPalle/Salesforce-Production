@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Queue xmlns="http://soap.sforce.com/2006/04/metadata">
+    <doesSendEmailToMembers>true</doesSendEmailToMembers>
+    <name>Tier 2 Queue</name>
+    <queueMembers>
+        <users>
+            <user>cmartin@sunnybenefits.com</user>
+            <user>cavila@sunnybenefits.com</user>
+            <user>kzittel@sunnybenefits.com</user>
+            <user>mthangavel@sunnybenefits.com.prod</user>
+            <user>ssorto@sunnybenefits.com</user>
+        </users>
+    </queueMembers>
+    <queueSobject>
+        <sobjectType>Case</sobjectType>
+    </queueSobject>
+    <queueSobject>
+        <sobjectType>MessagingSession</sobjectType>
+    </queueSobject>
+</Queue>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>View card activity</label>
+    <protected>false</protected>
+    <values>
+        <field>Client__c</field>
+        <value xsi:type="xsd:string">Navitus</value>
+    </values>
+    <values>
+        <field>Language__c</field>
+        <value xsi:type="xsd:string">English</value>
+    </values>
+    <values>
+        <field>Message_1__c</field>
+        <value xsi:type="xsd:string">You can check your balances, review transactions, search nearby retailers, and more on the go by using the Sunny app. Please call Customer Service at the number on the back of your Visa® Prepaid Card if you need support.</value>
+    </values>
+</CustomMetadata>

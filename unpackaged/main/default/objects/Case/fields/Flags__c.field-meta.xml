@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Flags__c</fullName>
+    <label>Flags</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Agent Suspects Fraud</fullName>
+                <default>false</default>
+                <label>Agent Suspects Fraud</label>
+            </value>
+            <value>
+                <fullName>Member Is Elevated</fullName>
+                <default>false</default>
+                <label>Member Is Elevated</label>
+            </value>
+            <value>
+                <fullName>Repeat Issue</fullName>
+                <default>false</default>
+                <label>Repeat Issue</label>
+            </value>
+            <value>
+                <fullName>System Glitch</fullName>
+                <default>false</default>
+                <label>System Glitch</label>
+            </value>
+            <value>
+                <fullName>Agency Complaint</fullName>
+                <default>false</default>
+                <label>Agency Complaint</label>
+            </value>
+            <value>
+                <fullName>Service Request</fullName>
+                <default>false</default>
+                <label>Service Request</label>
+            </value>
+            <value>
+                <fullName>Official Grievance/Escalation</fullName>
+                <default>false</default>
+                <label>Official Grievance/Escalation</label>
+            </value>
+            <value>
+                <fullName>Complaint</fullName>
+                <default>false</default>
+                <label>Complaint</label>
+            </value>
+            <value>
+                <fullName>Escalation</fullName>
+                <default>false</default>
+                <label>Escalation</label>
+            </value>
+            <value>
+                <fullName>Major Issue</fullName>
+                <default>false</default>
+                <label>Major Issue</label>
+            </value>
+            <value>
+                <fullName>RCA Request</fullName>
+                <default>false</default>
+                <label>RCA Request</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>person_address_id__c</fullName>
+    <description>External ID from the aws of person address</description>
+    <inlineHelpText>Map the ID of aws here</inlineHelpText>
+    <label>person_address_id</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackTrending>false</trackTrending>
+    <type>TextArea</type>
+</CustomField>

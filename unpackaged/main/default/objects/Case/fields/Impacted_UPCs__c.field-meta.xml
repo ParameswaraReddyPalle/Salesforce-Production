@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Impacted_UPCs__c</fullName>
+    <description>This will have the impacted UPC&#39;s comma separated if more than one</description>
+    <inlineHelpText>Please enter the impacted UPS(s), separated by commas if you have more than one.</inlineHelpText>
+    <label>Impacted UPCs/MCCs</label>
+    <length>131072</length>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

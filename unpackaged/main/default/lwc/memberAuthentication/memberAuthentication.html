@@ -1,0 +1,25 @@
+<template>
+  <template if:true={showAuthCard}>
+    <lightning-card title="Verify Member Identity" class="slds-m-around_medium">
+      <div class="slds-p-around_medium">
+        <p>Please confirm the member’s identity before proceeding.</p>
+        <p><strong>Name:</strong> {callerData.lastName}</p>
+        <p><strong>DOB:</strong> {callerData.dob}</p>
+        <p><strong>Address:</strong> {callerData.address}</p>
+      </div>
+      <footer class="slds-card__footer slds-text-align_right">
+        <lightning-button
+          variant="brand"
+          label="Authenticate"
+          onclick={handleAuthenticated}>
+        </lightning-button>
+        <lightning-button
+          variant="destructive"
+          label="Fail"
+          onclick={handleNotAuthenticated}
+          class="slds-m-left_small">
+        </lightning-button>
+      </footer>
+    </lightning-card>
+  </template>
+</template>

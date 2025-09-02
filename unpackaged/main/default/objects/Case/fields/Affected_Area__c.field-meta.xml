@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Affected_Area__c</fullName>
+    <description>Identifies area of the system prompting an encounter</description>
+    <inlineHelpText>Select the appropriate area of the system or aspect of the Sunny program prompting the customer service engagement</inlineHelpText>
+    <label>Affected Area</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Login</fullName>
+                <default>false</default>
+                <label>Login</label>
+            </value>
+            <value>
+                <fullName>Cards</fullName>
+                <default>false</default>
+                <label>Cards</label>
+            </value>
+            <value>
+                <fullName>Rewards</fullName>
+                <default>false</default>
+                <label>Rewards</label>
+            </value>
+            <value>
+                <fullName>Communications</fullName>
+                <default>false</default>
+                <label>Communications</label>
+            </value>
+            <value>
+                <fullName>Activation</fullName>
+                <default>false</default>
+                <label>Activation</label>
+            </value>
+            <value>
+                <fullName>Eligible Items</fullName>
+                <default>false</default>
+                <label>Eligible Items</label>
+            </value>
+            <value>
+                <fullName>Acceptable Merchants</fullName>
+                <default>false</default>
+                <label>Acceptable Merchants</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

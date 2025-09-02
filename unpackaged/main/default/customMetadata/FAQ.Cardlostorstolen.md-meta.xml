@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Card lost or stolen</label>
+    <protected>false</protected>
+    <values>
+        <field>Client__c</field>
+        <value xsi:type="xsd:string">KP</value>
+    </values>
+    <values>
+        <field>Language__c</field>
+        <value xsi:type="xsd:string">English</value>
+    </values>
+    <values>
+        <field>Message_1__c</field>
+        <value xsi:type="xsd:string">You can freeze your Visa® prepaid debit card and order a new one in &quot;Settings&quot; &gt; &quot;Manage Card&quot;. 
+If you&#39;d like to freeze your card over the phone, please call our rewards customer service team at 1-888-338-2120. Representatives are available Monday through Friday, 8 a.m. to 11 p.m. Eastern time.</value>
+    </values>
+</CustomMetadata>

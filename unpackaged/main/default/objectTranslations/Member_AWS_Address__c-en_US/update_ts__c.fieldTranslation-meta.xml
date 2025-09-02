@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+        <help><!-- update_ts field in AWS. --></help>
+        <label><!-- update_ts --></label>
+        <name>update_ts__c</name>
+    </CustomFieldTranslation>

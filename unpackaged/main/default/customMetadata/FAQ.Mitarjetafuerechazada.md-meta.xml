@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Mi tarjeta fue rechazada</label>
+    <protected>false</protected>
+    <values>
+        <field>Client__c</field>
+        <value xsi:type="xsd:string">KP</value>
+    </values>
+    <values>
+        <field>Language__c</field>
+        <value xsi:type="xsd:string">Spanish</value>
+    </values>
+    <values>
+        <field>Message_1__c</field>
+        <value xsi:type="xsd:string">Si su tarjeta es rechazada para una compra que usted considera que debe ser elegible, llame a nuestro equipo de atención al cliente de recompensas al 1-888-338-2120. Los representantes están disponibles de lunes a viernes, de 8:00 a.m. a 11:00 p.m., hora del este.  
+Puede haber algunas razones por las que su tarjeta fue rechazada, entre ellas, que no tenga nada de saldo o que no tenga saldo suficiente, o que la tienda minorista o el artículo no sean elegibles para el uso de recompensas.   
+No puede usar las recompensas para comprar alcohol, tabaco, armas de fuego o explosivos, y es posible que no se puedan utilizar en tiendas donde estos sean los principales productos a la venta, como licorerías, vinerías, armerías, tiendas de artículos deportivos y discotecas.  </value>
+    </values>
+</CustomMetadata>

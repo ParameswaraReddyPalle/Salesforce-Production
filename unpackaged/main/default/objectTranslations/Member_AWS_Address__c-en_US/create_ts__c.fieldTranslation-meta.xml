@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+        <help><!-- create_ts field from AWS. --></help>
+        <label><!-- create_ts --></label>
+        <name>create_ts__c</name>
+    </CustomFieldTranslation>

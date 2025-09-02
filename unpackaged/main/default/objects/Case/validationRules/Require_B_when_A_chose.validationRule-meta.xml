@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Require_B_when_A_chose</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+  NOT( ISPICKVAL( Primary_Intent_A__c , &quot;&quot; ) ),
+  NOT( ISPICKVAL( Primary_Intent_A__c , &quot;Other&quot; ) ),
+  ISPICKVAL( Primary_Intent_B__c , &quot;&quot; )
+)</errorConditionFormula>
+    <errorMessage>You selected a Primary Intent A — you must also select Primary Intent B</errorMessage>
+</ValidationRule>

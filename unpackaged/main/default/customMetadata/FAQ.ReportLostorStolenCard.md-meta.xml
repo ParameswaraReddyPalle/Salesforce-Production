@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Report a lost or stolen card</label>
+    <protected>false</protected>
+    <values>
+        <field>Client__c</field>
+        <value xsi:type="xsd:string">Navitus</value>
+    </values>
+    <values>
+        <field>Language__c</field>
+        <value xsi:type="xsd:string">English</value>
+    </values>
+    <values>
+        <field>Message_1__c</field>
+        <value xsi:type="xsd:string">You can request a replacement card within the Sunny app at no additional cost. In the Settings section, choose &quot;Manage Card,&quot; then &quot;Replace Card,&quot; and follow the prompts. You may also request a card through Customer Service by calling 1-877-946-5333.
+Your missing card will be immediately deactivated, and a new card will be sent to you.</value>
+    </values>
+</CustomMetadata>

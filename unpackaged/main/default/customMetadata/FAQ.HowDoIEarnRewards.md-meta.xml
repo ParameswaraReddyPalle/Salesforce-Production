@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>How Do I Earn Rewards?</label>
+    <protected>false</protected>
+    <values>
+        <field>Client__c</field>
+        <value xsi:type="xsd:string">KP</value>
+    </values>
+    <values>
+        <field>Language__c</field>
+        <value xsi:type="xsd:string">English</value>
+    </values>
+    <values>
+        <field>Message_1__c</field>
+        <value xsi:type="xsd:string">You earn rewards by doing simple healthy activities, like walking, eating well, meditating, and more. Each time you complete an activity in the Kaiser Permanente app or on kp.org your rewards will be loaded onto a Visa® prepaid card. You can also earn entries into monthly drawings where you have a chance to win an extra $100. 
+Check the rewards section to see what activities are available and start earning. </value>
+    </values>
+</CustomMetadata>

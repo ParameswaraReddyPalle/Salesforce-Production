@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Necesito más ayuda</label>
+    <protected>false</protected>
+    <values>
+        <field>Client__c</field>
+        <value xsi:type="xsd:string">KP</value>
+    </values>
+    <values>
+        <field>Language__c</field>
+        <value xsi:type="xsd:string">Spanish</value>
+    </values>
+    <values>
+        <field>Message_1__c</field>
+        <value xsi:type="xsd:string">Si tiene preguntas y necesita ayuda adicional, puede llamar al equipo de atención al cliente de recompensas al 1-888-338-2120. Los representantes están disponibles de lunes a viernes, de 8:00 a.m. a 11:00 p.m., hora del este.</value>
+    </values>
+</CustomMetadata>

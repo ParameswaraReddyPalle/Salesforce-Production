@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Product__c</fullName>
+    <label>Product</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Collateral</fullName>
+                <default>false</default>
+                <label>Collateral</label>
+            </value>
+            <value>
+                <fullName>CRM</fullName>
+                <default>false</default>
+                <label>CRM</label>
+            </value>
+            <value>
+                <fullName>Filtered Spend</fullName>
+                <default>false</default>
+                <label>Filtered Spend</label>
+            </value>
+            <value>
+                <fullName>Sunny App</fullName>
+                <default>false</default>
+                <label>Sunny App</label>
+            </value>
+            <value>
+                <fullName>Sunny Portal</fullName>
+                <default>false</default>
+                <label>Sunny Portal</label>
+            </value>
+            <value>
+                <fullName>Internal Systems</fullName>
+                <default>false</default>
+                <label>Internal Systems</label>
+            </value>
+            <value>
+                <fullName>IVR</fullName>
+                <default>false</default>
+                <label>IVR</label>
+            </value>
+            <value>
+                <fullName>Discount Program</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Discount Program</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

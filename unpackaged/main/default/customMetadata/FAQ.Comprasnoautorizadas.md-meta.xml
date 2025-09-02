@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Compras no autorizadas</label>
+    <protected>false</protected>
+    <values>
+        <field>Client__c</field>
+        <value xsi:type="xsd:string">KP</value>
+    </values>
+    <values>
+        <field>Language__c</field>
+        <value xsi:type="xsd:string">Spanish</value>
+    </values>
+    <values>
+        <field>Message_1__c</field>
+        <value xsi:type="xsd:string">Si observa compras no autorizadas en la actividad de su saldo, congele su tarjeta en &quot;Ajustes&quot; &gt; &quot;Administrar tarjeta&quot; y comuníquese con el servicio de atención al cliente de inmediato al número que se encuentra en el reverso de su tarjeta. Los representantes están disponibles de lunes a viernes, de 8:00 a.m. a 11:00 p.m., hora del este.</value>
+    </values>
+</CustomMetadata>

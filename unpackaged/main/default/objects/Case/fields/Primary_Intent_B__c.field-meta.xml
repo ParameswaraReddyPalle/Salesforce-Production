@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Primary_Intent_B__c</fullName>
+    <label>Primary Intent B</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Primary_Intent_A__c</controllingField>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>User Unable to Log In</fullName>
+                <default>false</default>
+                <label>User Unable to Log In</label>
+            </value>
+            <value>
+                <fullName>Caller Refused Identification</fullName>
+                <default>false</default>
+                <label>Caller Refused Identification</label>
+            </value>
+            <value>
+                <fullName>Device Compatibility &amp; Setup Issue</fullName>
+                <default>false</default>
+                <label>Device Compatibility &amp; Setup Issue</label>
+            </value>
+            <value>
+                <fullName>Data Collection &amp; Usage Concern</fullName>
+                <default>false</default>
+                <label>Data Collection &amp; Usage Concern</label>
+            </value>
+            <value>
+                <fullName>Other Issue</fullName>
+                <default>false</default>
+                <label>Other Issue</label>
+            </value>
+            <value>
+                <fullName>Lost / Stolen / Never Arrived</fullName>
+                <default>false</default>
+                <label>Lost / Stolen / Never Arrived</label>
+            </value>
+            <value>
+                <fullName>Card Mistake</fullName>
+                <default>false</default>
+                <label>Card Mistake</label>
+            </value>
+            <value>
+                <fullName>Activation Issue</fullName>
+                <default>false</default>
+                <label>Activation Issue</label>
+            </value>
+            <value>
+                <fullName>Print / Digital Mistake</fullName>
+                <default>false</default>
+                <label>Print / Digital Mistake</label>
+            </value>
+            <value>
+                <fullName>Transaction Issue</fullName>
+                <default>false</default>
+                <label>Transaction Issue</label>
+            </value>
+            <value>
+                <fullName>Alcohol / Tobacco / Firearms</fullName>
+                <default>false</default>
+                <label>Alcohol / Tobacco / Firearms</label>
+            </value>
+            <value>
+                <fullName>Refund / Credit Requested</fullName>
+                <default>false</default>
+                <label>Refund / Credit Requested</label>
+            </value>
+            <value>
+                <fullName>Concern With General Program</fullName>
+                <default>false</default>
+                <label>Concern With General Program</label>
+            </value>
+            <value>
+                <fullName>Earning Rewards</fullName>
+                <default>false</default>
+                <label>Earning Rewards</label>
+            </value>
+            <value>
+                <fullName>Benefits Usage Issue</fullName>
+                <default>false</default>
+                <label>Benefits Usage Issue</label>
+            </value>
+            <value>
+                <fullName>Routing Issue</fullName>
+                <default>false</default>
+                <label>Routing Issue</label>
+            </value>
+            <value>
+                <fullName>Language Issue</fullName>
+                <default>false</default>
+                <label>Language Issue</label>
+            </value>
+            <value>
+                <fullName>Authentication Issue</fullName>
+                <default>false</default>
+                <label>Authentication Issue</label>
+            </value>
+            <value>
+                <fullName>Ordering Issue</fullName>
+                <default>false</default>
+                <label>Ordering Issue</label>
+            </value>
+            <value>
+                <fullName>Balance Issue</fullName>
+                <default>false</default>
+                <label>Balance Issue</label>
+            </value>
+            <value>
+                <fullName>Error Message</fullName>
+                <default>false</default>
+                <label>Error Message</label>
+            </value>
+            <value>
+                <fullName>Button Grayed Out</fullName>
+                <default>false</default>
+                <label>Button Grayed Out</label>
+            </value>
+            <value>
+                <fullName>Screen / Tab Display Issue</fullName>
+                <default>false</default>
+                <label>Screen / Tab Display Issue</label>
+            </value>
+            <value>
+                <fullName>Omni-Channel Slow</fullName>
+                <default>false</default>
+                <label>Omni-Channel Slow</label>
+            </value>
+            <value>
+                <fullName>Omni-Channel Not Working</fullName>
+                <default>false</default>
+                <label>Omni-Channel Not Working</label>
+            </value>
+            <value>
+                <fullName>Transfer Issue</fullName>
+                <default>false</default>
+                <label>Transfer Issue</label>
+            </value>
+            <value>
+                <fullName>Authentication Button Issue</fullName>
+                <default>false</default>
+                <label>Authentication Button Issue</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Salesforce Issue</controllingFieldValue>
+            <valueName>Error Message</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Salesforce Issue</controllingFieldValue>
+            <valueName>Button Grayed Out</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Salesforce Issue</controllingFieldValue>
+            <valueName>Screen / Tab Display Issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Salesforce Issue</controllingFieldValue>
+            <valueName>Omni-Channel Slow</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Salesforce Issue</controllingFieldValue>
+            <valueName>Omni-Channel Not Working</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Salesforce Issue</controllingFieldValue>
+            <valueName>Transfer Issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Salesforce Issue</controllingFieldValue>
+            <valueName>Authentication Button Issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Account &amp; Settings</controllingFieldValue>
+            <valueName>User Unable to Log In</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Account &amp; Settings</controllingFieldValue>
+            <valueName>Caller Refused Identification</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Account &amp; Settings</controllingFieldValue>
+            <valueName>Device Compatibility &amp; Setup Issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Account &amp; Settings</controllingFieldValue>
+            <valueName>Data Collection &amp; Usage Concern</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Account &amp; Settings</controllingFieldValue>
+            <controllingFieldValue>Card &amp; Collateral</controllingFieldValue>
+            <controllingFieldValue>Transactions</controllingFieldValue>
+            <controllingFieldValue>IVR (Phone Tree)</controllingFieldValue>
+            <valueName>Other Issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Card &amp; Collateral</controllingFieldValue>
+            <valueName>Lost / Stolen / Never Arrived</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Card &amp; Collateral</controllingFieldValue>
+            <valueName>Card Mistake</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Card &amp; Collateral</controllingFieldValue>
+            <valueName>Activation Issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Card &amp; Collateral</controllingFieldValue>
+            <valueName>Print / Digital Mistake</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Transactions</controllingFieldValue>
+            <valueName>Transaction Issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Transactions</controllingFieldValue>
+            <valueName>Alcohol / Tobacco / Firearms</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Transactions</controllingFieldValue>
+            <valueName>Refund / Credit Requested</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rewards, Benefits &amp; Program Questions</controllingFieldValue>
+            <valueName>Concern With General Program</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rewards, Benefits &amp; Program Questions</controllingFieldValue>
+            <valueName>Earning Rewards</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rewards, Benefits &amp; Program Questions</controllingFieldValue>
+            <valueName>Benefits Usage Issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IVR (Phone Tree)</controllingFieldValue>
+            <valueName>Routing Issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IVR (Phone Tree)</controllingFieldValue>
+            <valueName>Language Issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IVR (Phone Tree)</controllingFieldValue>
+            <valueName>Authentication Issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IVR (Phone Tree)</controllingFieldValue>
+            <valueName>Ordering Issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IVR (Phone Tree)</controllingFieldValue>
+            <valueName>Balance Issue</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

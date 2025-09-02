@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Queue xmlns="http://soap.sforce.com/2006/04/metadata">
+    <doesSendEmailToMembers>false</doesSendEmailToMembers>
+    <name>IM Agents</name>
+    <queueMembers>
+        <users>
+            <user>bmcmullan+scv-20250814@sunnybenefits.com</user>
+            <user>dsrinivasan+scv-20250814@sunnybenefits.com</user>
+            <user>eoosten+scv-20250814@sunnybenefits.com</user>
+            <user>jwhiting+scv-20250814@sunnybenefits.com</user>
+            <user>lhinchey+scv-20250814@sunnybenefits.com</user>
+            <user>mdelatour@sunnybenefits.com</user>
+            <user>tlewis+scv-20250814@sunnybenefits.com</user>
+            <user>tjohnson+scv-20250814@sunnybenefits.com</user>
+        </users>
+    </queueMembers>
+    <queueSobject>
+        <sobjectType>Case</sobjectType>
+    </queueSobject>
+</Queue>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Require_SecondaryIntent_C_When_B</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+
+  NOT( ISBLANK( TEXT( Secondary_Intent_B__c ) ) ),
+
+  NOT(
+    OR(
+      TEXT(Secondary_Intent_B__c) = &quot;User Unable to Log In&quot;,
+      TEXT(Secondary_Intent_B__c) = &quot;Caller Refused Identification&quot;,
+      TEXT(Secondary_Intent_B__c) = &quot;Device Compatibility &amp; Setup Issue&quot;,
+      TEXT(Secondary_Intent_B__c) = &quot;Data Collection &amp; Usage Concern&quot;,
+      TEXT(Secondary_Intent_B__c) = &quot;Other Issue&quot;,
+
+      TEXT(Secondary_Intent_B__c) = &quot;Activation Issue&quot;,
+
+      TEXT(Secondary_Intent_B__c) = &quot;Alcohol / Tobacco / Firearms&quot;,
+      TEXT(Secondary_Intent_B__c) = &quot;Refund / Credit Requested&quot;,
+
+      TEXT(Secondary_Intent_B__c) = &quot;Language Issue&quot;,
+      TEXT(Secondary_Intent_B__c) = &quot;Authentication Issue&quot;,
+      TEXT(Secondary_Intent_B__c) = &quot;Balance Issue&quot;,
+
+
+      TEXT(Secondary_Intent_B__c) = &quot;Error Message&quot;,
+      TEXT(Secondary_Intent_B__c) = &quot;Button Grayed Out&quot;,
+      TEXT(Secondary_Intent_B__c) = &quot;Screen / Tab Display Issue&quot;,
+      TEXT(Secondary_Intent_B__c) = &quot;Omni-Channel Slow&quot;,
+      TEXT(Secondary_Intent_B__c) = &quot;Omni-Channel Not Working&quot;,
+      TEXT(Secondary_Intent_B__c) = &quot;Transfer Issue&quot;,
+      TEXT(Secondary_Intent_B__c) = &quot;Authentication Button Issue&quot;
+    )
+  ),
+
+  ISBLANK( TEXT( Secondary_Intent_C__c ) )
+)</errorConditionFormula>
+    <errorMessage>When you select a Secondary Intent B (except the ones listed above), you must also select Secondary Intent C.</errorMessage>
+</ValidationRule>

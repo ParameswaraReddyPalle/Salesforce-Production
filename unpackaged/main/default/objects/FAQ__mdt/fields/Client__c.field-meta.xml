@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Client__c</fullName>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Client</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>KP</fullName>
+                <default>true</default>
+                <label>KP</label>
+            </value>
+            <value>
+                <fullName>Navitus</fullName>
+                <default>false</default>
+                <label>Navitus</label>
+            </value>
+            <value>
+                <fullName>Sunny</fullName>
+                <default>false</default>
+                <label>Sunny</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

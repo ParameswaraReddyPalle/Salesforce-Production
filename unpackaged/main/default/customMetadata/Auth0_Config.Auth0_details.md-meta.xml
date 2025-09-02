@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Auth0 details</label>
+    <protected>false</protected>
+    <values>
+        <field>Auth_Audience__c</field>
+        <value xsi:type="xsd:string">https://contact-center-sunny.us.auth0.com/api/v2/</value>
+    </values>
+    <values>
+        <field>Auth_URL_Base__c</field>
+        <value xsi:type="xsd:string">https://contact-center-sunny.us.auth0.com/authorize</value>
+    </values>
+    <values>
+        <field>Client_ID__c</field>
+        <value xsi:type="xsd:string">QpGoBVziMqgO9quOMssQYnk4JDXCxhf8</value>
+    </values>
+    <values>
+        <field>Client_Secret__c</field>
+        <value xsi:type="xsd:string">YGNBupKj3tBQHVFdCqsGk8vEbR3hqjB75RxAXZ8qYk-VLpD_d9IIWwdJwv70GFH5</value>
+    </values>
+    <values>
+        <field>Redirect_URI__c</field>
+        <value xsi:type="xsd:string">https://sunnybenefits1.lightning.force.com/apex/Auth0Callback</value>
+    </values>
+    <values>
+        <field>Token_Endpoint__c</field>
+        <value xsi:type="xsd:string">https://contact-center-sunny.us.auth0.com/oauth/token</value>
+    </values>
+</CustomMetadata>

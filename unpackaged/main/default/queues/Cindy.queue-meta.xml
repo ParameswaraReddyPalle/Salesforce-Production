@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Queue xmlns="http://soap.sforce.com/2006/04/metadata">
+    <doesSendEmailToMembers>false</doesSendEmailToMembers>
+    <name>T1 Chat Queue</name>
+    <queueMembers>
+        <publicGroups>
+            <publicGroup>Omni_Team</publicGroup>
+            <publicGroup>Tier_2_Chat_Team</publicGroup>
+        </publicGroups>
+        <users>
+            <user>mthangavel@sunnybenefits.com.prod</user>
+            <user>ppalle@sunnybenefits.com</user>
+        </users>
+    </queueMembers>
+    <queueRoutingConfig>Cindy</queueRoutingConfig>
+    <queueSobject>
+        <sobjectType>LiveChatTranscript</sobjectType>
+    </queueSobject>
+    <queueSobject>
+        <sobjectType>MessagingSession</sobjectType>
+    </queueSobject>
+</Queue>

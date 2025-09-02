@@ -1,0 +1,360 @@
+<template>
+  <lightning-tabset class="slds-m-around_medium">
+
+    <!-- ─── NOTES TAB ─────────────── -->
+    <lightning-tab label="Notes" id="notesTab" >
+      <lightning-card class="slds-m-bottom_medium">
+        <div class="slds-p-around_medium">
+          <template if:true={parentId}>
+            <!-- 1) Note text -->
+            <lightning-textarea
+              label="Type your note…"
+              value={noteText}
+              onchange={handleNoteTextChange}
+              rows="7"
+              style="--slds-c-textarea-sizing-height-min:200px">
+            </lightning-textarea>
+
+            <!-- 2) Primary-Intent chain -->
+            <div class="slds-grid slds-wrap slds-gutters_small slds-m-top_medium">
+              <!-- A always -->
+              <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3">
+                <lightning-combobox
+                  name="notePrimaryA"
+                  label="Primary A"
+                  options={notePrimaryOptions}
+                  value={notePrimaryA}
+                  placeholder="--None--"
+                  onchange={handleNotePrimaryAChange}>
+                </lightning-combobox>
+              </div>
+
+              <!-- B if A ≠ Other -->
+              <template if:true={noteShowPrimaryB}>
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3">
+                  <lightning-combobox
+                    name="notePrimaryB"
+                    label="A.1"
+                    options={noteSecondaryOptions}
+                    value={notePrimaryB}
+                    placeholder="--None--"
+                    onchange={handleNotePrimaryBChange}>
+                  </lightning-combobox>
+                </div>
+              </template>
+
+              <!-- C if B not exempt -->
+              <template if:true={noteShowPrimaryC}>
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3">
+                  <lightning-combobox
+                    name="notePrimaryC"
+                    label="A.2"
+                    options={noteTertiaryOptions}
+                    value={notePrimaryC}
+                    placeholder="--None--"
+                    onchange={handleNotePrimaryCChange}>
+                  </lightning-combobox>
+                </div>
+              </template>
+            </div>
+
+            <!-- 3) Secondary-Intent chain -->
+            <div class="slds-grid slds-wrap slds-gutters_small slds-m-top_small">
+              <template if:true={noteShowPrimaryB}>
+              <div class="slds-col slds-text-align_right slds-size_1-of-1 slds-m-top_medium">
+                <template if:false={showSecondaryChainNote}>
+                  <lightning-button
+                    label="+ Add Intent"
+                    variant="neutral"
+                    onclick={handleAddSecondaryNote}>
+                  </lightning-button>
+                </template>
+              </div>
+            </template>
+              <!-- A shows when Primary B is visible -->
+              <template if:true={showSecondaryChainNote}>
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3">
+                  <lightning-combobox
+                    name="noteSecondaryA"
+                    label="Secondary B"
+                    options={notePrimaryOptions}
+                    value={noteSecondaryA}
+                    placeholder="--None--"
+                    onchange={handleNoteSecondaryAChange}>
+                  </lightning-combobox>
+                </div>
+              </template>
+
+              <!-- B if secondaryA ≠ Other -->
+              <template if:true={noteShowSecondaryB}>
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3">
+                  <lightning-combobox
+                    name="noteSecondaryB"
+                    label="B.1"
+                    options={noteSecondaryBOptions}
+                    value={noteSecondaryB}
+                    placeholder="--None--"
+                    onchange={handleNoteSecondaryBChange}>
+                  </lightning-combobox>
+                </div>
+              </template>
+
+              <!-- C if secondaryB not exempt -->
+              <template if:true={noteShowSecondaryC}>
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3">
+                  <lightning-combobox
+                    name="noteSecondaryC"
+                    label="B.2"
+                    options={noteSecondaryCOptions}
+                    value={noteSecondaryC}
+                    placeholder="--None--"
+                    onchange={handleNoteSecondaryCChange}>
+                  </lightning-combobox>
+                </div>
+              </template>
+            </div>
+
+                        <!-- 4) Resolution -->
+            <div class="slds-grid slds-wrap slds-gutters_small slds-m-top_small">
+              <!-- For VoiceCall pages -->
+              <template if:true={isVoiceCallPage}>
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_2-of-3">
+                  <lightning-combobox
+                    name="callResolution"
+                    label="Call Disposition"
+                    options={callResolutionOptions}
+                    value={callResolution}
+                    placeholder="--None--"
+                    onchange={handleCallResolutionChange}>
+                  </lightning-combobox>
+                </div>
+              </template>
+
+              <!-- For MessagingSession pages -->
+              <template if:true={isMessagingSessionPage}>
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_2-of-3">
+                  <lightning-combobox
+                    name="sessionResolution"
+                    label="Chat Disposition"
+                    options={sessionResolutionOptions}
+                    value={sessionResolution}
+                    placeholder="--None--"
+                    onchange={handleSessionResolutionChange}>
+                  </lightning-combobox>
+                </div>
+              </template>
+            </div>
+
+
+            <!-- 4) Save -->
+            <div class="slds-text-align_right slds-m-top_medium">
+              <lightning-button
+                label="Save"
+                variant="brand"
+                onclick={saveNote}
+                disabled={isSaveDisabled}>
+              </lightning-button>
+            </div>
+          </template>
+
+          <template if:false={parentId}>
+            <p>No record found to attach notes to.</p>
+          </template>
+        </div>
+      </lightning-card>
+    </lightning-tab>
+
+    <!-- ─── CASES TAB ─────────────── -->
+    <lightning-tab label="Cases" id="casesTab">
+      <lightning-card title="Submit a Case">
+        <div slot="actions">
+          <lightning-button
+            label="Add Case"
+            icon-name="utility:add"
+            variant="neutral"
+            onclick={toggleCaseForm}>
+          </lightning-button>
+        </div>
+
+        <!-- Case Form -->
+        <template if:true={showCaseForm}>
+          <div class="slds-p-around_medium" style="position: relative;">
+
+            <!-- Added Spinner Aug 25 -->
+            <template if:true={isLoading}>
+                <lightning-spinner
+                  alternative-text="Loading"
+                  size="small">
+                </lightning-spinner>
+              </template>
+            
+
+            <div class="slds-grid slds-wrap slds-gutters_small">
+              <!-- Description -->
+              <div class="slds-col slds-size_1-of-1">
+                <lightning-textarea
+                  name="caseDescription"
+                  label="Description"
+                  rows="4"
+                  value={caseDescription}
+                  onchange={handleCaseFieldChange}
+                  style="--slds-c-textarea-sizing-height-min:100px">
+                </lightning-textarea>
+              </div>
+
+              <!-- 1) PRIMARY INTENT ROW -->
+              <div class="slds-col slds-size_1-of-1">
+                <div class="slds-grid slds-wrap slds-gutters_small slds-m-top_medium">
+                  <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3">
+                    <lightning-combobox
+                      name="casePrimaryA"
+                      label="Primary A"
+                      options={casePrimaryOptions}
+                      value={casePrimaryA}
+                      placeholder="--None--"
+                      onchange={handleCasePrimaryAChange}>
+                    </lightning-combobox>
+                  </div>
+                  <template if:true={caseShowPrimaryB}>
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3">
+                      <lightning-combobox
+                        name="casePrimaryB"
+                        label="A.1"
+                        options={caseSecondaryOptions}
+                        value={casePrimaryB}
+                        placeholder="--None--"
+                        onchange={handleCasePrimaryBChange}>
+                      </lightning-combobox>
+                    </div>
+                  </template>
+                  <template if:true={caseShowPrimaryC}>
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3">
+                      <lightning-combobox
+                        name="casePrimaryC"
+                        label="A.2"
+                        options={caseTertiaryOptions}
+                        value={casePrimaryC}
+                        placeholder="--None--"
+                        onchange={handleCasePrimaryCChange}>
+                      </lightning-combobox>
+                    </div>
+                  </template>
+                </div>
+              </div>
+
+              <!-- 2) SECONDARY INTENT ROW -->
+              <template if:true={caseShowPrimaryB}>
+                <div class="slds-col slds-text-align_right slds-size_1-of-1 slds-m-top_medium">
+                  <template if:false={showSecondaryChain}>
+                  <lightning-button
+                    label="+ Add Intent"
+                    variant="neutral"
+                    onclick={handleAddSecondary}>
+                  </lightning-button>
+                  </template>
+                </div>
+              </template>
+              <template if:true={showSecondaryChain}>
+                <div class="slds-col slds-size_1-of-1">
+                  <div class="slds-grid slds-wrap slds-gutters_small slds-m-top_small">
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3">
+                      <lightning-combobox
+                        name="caseSecondaryA"
+                        label="Secondary B"
+                        options={casePrimaryOptions}
+                        value={caseSecondaryA}
+                        placeholder="--None--"
+                        onchange={handleCaseSecondaryAChange}>
+                      </lightning-combobox>
+                    </div>
+                    <template if:true={caseShowSecondaryB}>
+                      <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3">
+                        <lightning-combobox
+                          name="caseSecondaryB"
+                          label="B.1"
+                          options={caseSecondaryBOptions}
+                          value={caseSecondaryB}
+                          placeholder="--None--"
+                          onchange={handleCaseSecondaryBChange}>
+                        </lightning-combobox>
+                      </div>
+                    </template>
+                    <template if:true={caseShowSecondaryC}>
+                      <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3">
+                        <lightning-combobox
+                          name="caseSecondaryC"
+                          label="B.2"
+                          options={caseSecondaryCOptions}
+                          value={caseSecondaryC}
+                          placeholder="--None--"
+                          onchange={handleCaseSecondaryCChange}>
+                        </lightning-combobox>
+                      </div>
+                    </template>
+                  </div>
+                </div>
+              </template>
+
+              <!-- Flags -->
+              <div class="slds-col slds-size_1-of-1 slds-m-top_small">
+                <lightning-dual-listbox
+                  name="caseFlags"
+                  label="Flags"
+                  source-label="Available"
+                  selected-label="Selected"
+                  options={caseFlagOptions}
+                  value={caseFlags}
+                  onchange={handleCaseFieldChange}>
+                </lightning-dual-listbox>
+              </div>
+
+              <!-- Submit / Cancel -->
+              <div class="slds-col slds-size_1-of-1 slds-text-align_right slds-m-top_small">
+                <lightning-button label="Cancel" onclick={toggleCaseForm}></lightning-button>
+                <lightning-button
+                  label="Submit"
+                  variant="brand"
+                  class="slds-m-left_small"
+                  onclick={handleSubmitCase}>
+                </lightning-button>
+              </div>
+            </div>
+          </div>
+        </template>
+      </lightning-card>
+      <!-- ─── RECENT INTERACTION CASES ─── -->
+      <lightning-card title="Cases for this Interaction">
+        <div class="slds-p-around_medium">
+          <template if:true={createdCases.length}>
+            <table class="slds-table slds-table_bordered slds-table_cell-buffer">
+              <thead>
+                <tr class="slds-text-title_caps">
+                  <th scope="col">Case Number</th>
+                  <th scope="col">Status</th>
+                  <th scope="col">Created</th>
+                </tr>
+              </thead>
+              <tbody>
+                <template for:each={createdCases} for:item="c">
+                  <tr key={c.Id}>
+                    <td>
+                      <a href={c.url} target="_blank">
+                        {c.CaseNumber}
+                      </a>
+                    </td>
+                    <td>{c.Status}</td>
+                    <td>{c.CreatedDate}</td>
+                  </tr>
+                </template>
+              </tbody>
+            </table>
+          </template>
+          <template if:false={createdCases.length}>
+            <p>No recent records.</p>
+          </template>
+        </div>
+      </lightning-card>
+    </lightning-tab>
+
+  </lightning-tabset>
+</template>

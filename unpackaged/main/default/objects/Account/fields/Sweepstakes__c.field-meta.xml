@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sweepstakes__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Indicates whether some members of this group will have access to a sweepstakes program</description>
+    <inlineHelpText>If this is checked, at least some members of this group will have access to sweepstakes.  That means that when the member completes some tasks, instead of receiving dollars they will be entered into a sweepstakes to receives prizes.</inlineHelpText>
+    <label>Sweepstakes</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

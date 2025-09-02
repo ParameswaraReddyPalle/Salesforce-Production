@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SamlSsoConfig xmlns="http://soap.sforce.com/2006/04/metadata">
+    <executionUserId>005Hs00000Hh2JL</executionUserId>
+    <identityLocation>SubjectNameId</identityLocation>
+    <identityMapping>FederationId</identityMapping>
+    <issuer>urn:contact-center-sunny.us.auth0.com</issuer>
+    <loginUrl>https://contact-center-sunny.us.auth0.com/samlp/QpGoBVziMqgO9quOMssQYnk4JDXCxhf8</loginUrl>
+    <name>urn:contact-center-sunny.us.auth0.com</name>
+    <oauthTokenEndpoint>https://sunnybenefits1.my.salesforce.com/services/oauth2/token</oauthTokenEndpoint>
+    <redirectBinding>true</redirectBinding>
+    <requestSignatureMethod>1</requestSignatureMethod>
+    <requestSigningCertId>0P1Hs000006P5vn</requestSigningCertId>
+    <salesforceLoginUrl>https://sunnybenefits1.my.salesforce.com</salesforceLoginUrl>
+    <samlEntityId>https://sunnybenefits1.my.salesforce.com</samlEntityId>
+    <samlJitHandlerId>01pHs00000aNxP5</samlJitHandlerId>
+    <samlVersion>SAML2_0</samlVersion>
+    <singleLogoutBinding>RedirectBinding</singleLogoutBinding>
+    <singleLogoutUrl>https://contact-center-sunny.us.auth0.com/samlp/QpGoBVziMqgO9quOMssQYnk4JDXCxhf8/logout</singleLogoutUrl>
+    <useConfigRequestMethod>false</useConfigRequestMethod>
+    <useSameDigestAlgoForSigning>true</useSameDigestAlgoForSigning>
+    <userProvisioning>true</userProvisioning>
+    <validationCert>MIIDHTCCAgWgAwIBAgIJOkyBPiWeXBawMA0GCSqGSIb3DQEBCwUAMCwxKjAoBgNVBAMTIWNvbnRhY3QtY2VudGVyLXN1bm55LnVzLmF1dGgwLmNvbTAeFw0yNTA2MDUxNTU4NDNaFw0zOTAyMTIxNTU4NDNaMCwxKjAoBgNVBAMTIWNvbnRhY3QtY2VudGVyLXN1bm55LnVzLmF1dGgwLmNvbTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAMt59UUIPk/y9QIoCqJvfbiBg5eBWwmrYUFsxA5uon82OtJahScgV6q5GJd028n5Chk0IzBcbGSvb4c2LDaY/c9HmsbIz5hPuHbiUDgQd69Mf3DlqW94i/JUAU9deFl1q7/XJMq1OLrFrsCrjM4HJ7zaYwNFK7Yk9sHGoWSpR4gjl/sonnbhReM+thAF1FffT+grJNHQWo6lrkkBxdT36BA25QUEdnQ1W6y5uZO9nWCtpmoOUAbaKu83sFbBcLlNR5CQSgBAng3BzqdLqgpvdH8aCrEdVDpISxuS1LztkxUFdGmi2mk7/UldCsHy+7DurPfpqdSXDenH+L41akZkO70CAwEAAaNCMEAwDwYDVR0TAQH/BAUwAwEB/zAdBgNVHQ4EFgQUj/44GmXNrsaTmznORr+XSBDw2PkwDgYDVR0PAQH/BAQDAgKEMA0GCSqGSIb3DQEBCwUAA4IBAQB/201/MU7L/P5UDjgASg572pN65rSRvH8Ba7caW6jnmC7abVaDfc/nOqsUi0eIh1t8jdEEUmsl07lOmHDdRZ8RrnY74o6O4hlPqALcj9p3VlMZOPpjEZJ1IZGHNiEKnFIrYKlugNM6X8wZBIFXo8oNfbQJrVdzmGYjNkNaca4ePmf7MCQRF2BiSLus/ZbVp1/TnKRz0BYtnyu4i9JCvWe+q5zf8QfJgGP+luEk4J7tuwm0iOBZdh3kQrPkmaIqOP61UZw24CcjXzu90T+1djv1iXRWAidphCqVp9uGEesG8EDXhMSs7W+go5M8fnf86ymBAiKlncAtz3QB52/cpvCM</validationCert>
+</SamlSsoConfig>

@@ -1,0 +1,35 @@
+<template>
+  <!-- Button to launch the authentication popup -->
+  <lightning-button label="Launch Auth Popup" onclick={launchPopup} class="slds-m-around_medium"></lightning-button>
+
+  <!-- Authentication Popup Modal (Using Lightning Modal) -->
+  <template if:true={showPopup}>
+    <lightning-card>
+      <header class="slds-card__header">
+        <h2 class="slds-text-heading_medium">Authenticate Caller</h2>
+      </header>
+      <div class="slds-card__body slds-p-around_medium">
+        <p><strong>Name:</strong> {callerData.firstName} {callerData.lastName}</p>
+        <p><strong>DOB:</strong> {callerData.dob}</p>
+        <p><strong>Member ID:</strong> {callerData.memberId}</p>
+      </div>
+      <footer class="slds-card__footer slds-text-align_right">
+        <lightning-button variant="brand" label="Authenticated" onclick={handleAuthenticated}></lightning-button>
+        <lightning-button variant="destructive" label="Not Authenticated" onclick={handleNotAuthenticated}></lightning-button>
+      </footer>
+    </lightning-card>
+  </template>
+
+  <!-- Member Details Section (Displayed after Authentication) -->
+  <template if:true={showDetails}>
+    <div class="slds-box slds-theme_default slds-m-top_medium">
+      <h3 class="slds-text-heading_medium">Member Details</h3>
+      <p><strong>Member Type:</strong> {callerData.memberType}</p>
+      <p><strong>Email:</strong> {callerData.email}</p>
+      <p><strong>Mobile Phone:</strong> {callerData.mobilePhone}</p>
+      <p><strong>Eligibility:</strong> {callerData.eligibilityStart} to {callerData.eligibilityEnd}</p>
+      <p><strong>Rewards:</strong> {callerData.rewards}</p> <!-- Display rewards here -->
+      <p><strong>Address:</strong> {callerData.address}</p>
+    </div>
+  </template>
+</template>

@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Secondary_Intent_B__c</fullName>
+    <label>Secondary Intent B</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Secondary_Intent_A__c</controllingField>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Logging In &amp; Account Preferences</fullName>
+                <default>false</default>
+                <label>Logging In &amp; Account Preferences</label>
+            </value>
+            <value>
+                <fullName>Device Compatibility &amp; Setup</fullName>
+                <default>false</default>
+                <label>Device Compatibility &amp; Setup</label>
+            </value>
+            <value>
+                <fullName>Data Collection &amp; Usage</fullName>
+                <default>false</default>
+                <label>Data Collection &amp; Usage</label>
+            </value>
+            <value>
+                <fullName>Card Activation</fullName>
+                <default>false</default>
+                <label>Card Activation</label>
+            </value>
+            <value>
+                <fullName>Card Activation Issue</fullName>
+                <default>false</default>
+                <label>Card Activation Issue</label>
+            </value>
+            <value>
+                <fullName>General Card Questions</fullName>
+                <default>false</default>
+                <label>General Card Questions</label>
+            </value>
+            <value>
+                <fullName>Card Replacement</fullName>
+                <default>false</default>
+                <label>Card Replacement</label>
+            </value>
+            <value>
+                <fullName>Card Mistake</fullName>
+                <default>false</default>
+                <label>Card Mistake</label>
+            </value>
+            <value>
+                <fullName>Lost / Stolen / Never Arrived</fullName>
+                <default>false</default>
+                <label>Lost / Stolen / Never Arrived</label>
+            </value>
+            <value>
+                <fullName>Print / Digital</fullName>
+                <default>false</default>
+                <label>Print / Digital</label>
+            </value>
+            <value>
+                <fullName>General Transaction Questions</fullName>
+                <default>false</default>
+                <label>General Transaction Questions</label>
+            </value>
+            <value>
+                <fullName>Alcohol / Tobacco / Firearms</fullName>
+                <default>false</default>
+                <label>Alcohol / Tobacco / Firearms</label>
+            </value>
+            <value>
+                <fullName>Transaction Concerns</fullName>
+                <default>false</default>
+                <label>Transaction Concerns</label>
+            </value>
+            <value>
+                <fullName>Refund / Credit Requested</fullName>
+                <default>false</default>
+                <label>Refund / Credit Requested</label>
+            </value>
+            <value>
+                <fullName>Program Overview</fullName>
+                <default>false</default>
+                <label>Program Overview</label>
+            </value>
+            <value>
+                <fullName>Earning Rewards</fullName>
+                <default>false</default>
+                <label>Earning Rewards</label>
+            </value>
+            <value>
+                <fullName>Benefits Usage</fullName>
+                <default>false</default>
+                <label>Benefits Usage</label>
+            </value>
+            <value>
+                <fullName>Routing Issue</fullName>
+                <default>false</default>
+                <label>Routing Issue</label>
+            </value>
+            <value>
+                <fullName>Language Issue</fullName>
+                <default>false</default>
+                <label>Language Issue</label>
+            </value>
+            <value>
+                <fullName>Authentication Issue</fullName>
+                <default>false</default>
+                <label>Authentication Issue</label>
+            </value>
+            <value>
+                <fullName>Ordering</fullName>
+                <default>false</default>
+                <label>Ordering</label>
+            </value>
+            <value>
+                <fullName>Balance Issue</fullName>
+                <default>false</default>
+                <label>Balance Issue</label>
+            </value>
+            <value>
+                <fullName>Other Issue</fullName>
+                <default>false</default>
+                <label>Other Issue</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Account &amp; Settings</controllingFieldValue>
+            <valueName>Logging In &amp; Account Preferences</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Account &amp; Settings</controllingFieldValue>
+            <valueName>Device Compatibility &amp; Setup</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Account &amp; Settings</controllingFieldValue>
+            <valueName>Data Collection &amp; Usage</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Account &amp; Settings</controllingFieldValue>
+            <controllingFieldValue>Card &amp; Collateral</controllingFieldValue>
+            <controllingFieldValue>Transactions</controllingFieldValue>
+            <controllingFieldValue>Rewards, Benefits &amp; Program Questions</controllingFieldValue>
+            <valueName>Other</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Card &amp; Collateral</controllingFieldValue>
+            <valueName>Card Activation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Card &amp; Collateral</controllingFieldValue>
+            <valueName>Card Activation Issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Card &amp; Collateral</controllingFieldValue>
+            <valueName>General Card Questions</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Card &amp; Collateral</controllingFieldValue>
+            <valueName>Card Replacement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Card &amp; Collateral</controllingFieldValue>
+            <valueName>Card Mistake</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Card &amp; Collateral</controllingFieldValue>
+            <valueName>Lost / Stolen / Never Arrived</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Card &amp; Collateral</controllingFieldValue>
+            <valueName>Print / Digital</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Transactions</controllingFieldValue>
+            <valueName>General Transaction Questions</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Transactions</controllingFieldValue>
+            <valueName>Alcohol / Tobacco / Firearms</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Transactions</controllingFieldValue>
+            <valueName>Transaction Concerns</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Transactions</controllingFieldValue>
+            <valueName>Refund / Credit Requested</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rewards, Benefits &amp; Program Questions</controllingFieldValue>
+            <valueName>Program Overview</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rewards, Benefits &amp; Program Questions</controllingFieldValue>
+            <valueName>Earning Rewards</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rewards, Benefits &amp; Program Questions</controllingFieldValue>
+            <valueName>Benefits Usage</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IVR (Phone Tree)</controllingFieldValue>
+            <valueName>Routing Issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IVR (Phone Tree)</controllingFieldValue>
+            <valueName>Language Issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IVR (Phone Tree)</controllingFieldValue>
+            <valueName>Authentication Issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IVR (Phone Tree)</controllingFieldValue>
+            <valueName>Ordering</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IVR (Phone Tree)</controllingFieldValue>
+            <valueName>Balance Issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IVR (Phone Tree)</controllingFieldValue>
+            <valueName>Other Issue</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

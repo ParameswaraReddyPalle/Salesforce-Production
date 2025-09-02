@@ -1,0 +1,26 @@
+<template>
+  <!-- STEP 1: Verify Identity -->
+  <template if:true={showStep1}>
+    <c-member-authentication
+      record-id={recordId}
+      onauthenticated={handleAuthSuccess}
+      onnotauthenticated={handleAuthFail}>
+    </c-member-authentication>
+  </template>
+
+  <!-- STEP 1b: Not Authenticated → Case Creation form -->
+  <template if:true={showCaseCreation}>
+    <c-case-creation
+      record-id={recordId}
+      object-api-name={objectApiName}>
+    </c-case-creation>
+  </template>
+
+  <!-- STEP 2: Authenticated → Full Dashboard -->
+  <template if:true={showDashboard}>
+    <c-ticket-dashboard
+      record-id={recordId}
+      object-api-name={objectApiName}>
+    </c-ticket-dashboard>
+  </template>
+</template>

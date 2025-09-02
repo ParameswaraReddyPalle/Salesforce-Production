@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Client_Escalation_Phone__c</fullName>
+    <description>Phone number for the client/group to use to transfer member calls to the client</description>
+    <inlineHelpText>Use this phone number for the client/group when necessary to transfer member phone calls regarding issues unrelated to the Sunny program, grievances, etc.</inlineHelpText>
+    <label>Client Escalation Phone</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Phone</type>
+</CustomField>

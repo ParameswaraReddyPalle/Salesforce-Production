@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Primary_Intent_C__c</fullName>
+    <label>Primary Intent C</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Primary_Intent_B__c</controllingField>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>General Questions</fullName>
+                <default>false</default>
+                <label>General Questions</label>
+            </value>
+            <value>
+                <fullName>Freeze &amp; Replacement Requested</fullName>
+                <default>false</default>
+                <label>Freeze &amp; Replacement Requested</label>
+            </value>
+            <value>
+                <fullName>Freeze &amp; Replacement Unsuccessful</fullName>
+                <default>false</default>
+                <label>Freeze &amp; Replacement Unsuccessful</label>
+            </value>
+            <value>
+                <fullName>Ineligible Card Received</fullName>
+                <default>false</default>
+                <label>Ineligible Card Received</label>
+            </value>
+            <value>
+                <fullName>Wrong Card (for Program) Received</fullName>
+                <default>false</default>
+                <label>Wrong Card (for Program) Received</label>
+            </value>
+            <value>
+                <fullName>Someone Else’s Card Received</fullName>
+                <default>false</default>
+                <label>Someone Else’s Card Received</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+            <value>
+                <fullName>Eligible Item Error</fullName>
+                <default>false</default>
+                <label>Eligible Item Error</label>
+            </value>
+            <value>
+                <fullName>In-Network Retailer Error</fullName>
+                <default>false</default>
+                <label>In-Network Retailer Error</label>
+            </value>
+            <value>
+                <fullName>Available Funds Not Accepted</fullName>
+                <default>false</default>
+                <label>Available Funds Not Accepted</label>
+            </value>
+            <value>
+                <fullName>Card Declined</fullName>
+                <default>false</default>
+                <label>Card Declined</label>
+            </value>
+            <value>
+                <fullName>Concerns</fullName>
+                <default>false</default>
+                <label>Concerns</label>
+            </value>
+            <value>
+                <fullName>System / Tech Glitch</fullName>
+                <default>false</default>
+                <label>System / Tech Glitch</label>
+            </value>
+            <value>
+                <fullName>Rewards Expired</fullName>
+                <default>false</default>
+                <label>Rewards Expired</label>
+            </value>
+            <value>
+                <fullName>Other Issue</fullName>
+                <default>false</default>
+                <label>Other Issue</label>
+            </value>
+            <value>
+                <fullName>Routing Failed</fullName>
+                <default>false</default>
+                <label>Routing Failed</label>
+            </value>
+            <value>
+                <fullName>Unexpected Result</fullName>
+                <default>false</default>
+                <label>Unexpected Result</label>
+            </value>
+            <value>
+                <fullName>Order Status</fullName>
+                <default>false</default>
+                <label>Order Status</label>
+            </value>
+            <value>
+                <fullName>Order Issue</fullName>
+                <default>false</default>
+                <label>Order Issue</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Benefits Usage Issue</controllingFieldValue>
+            <controllingFieldValue>Ordering Issue</controllingFieldValue>
+            <controllingFieldValue>Earning Rewards</controllingFieldValue>
+            <controllingFieldValue>Lost / Stolen / Never Arrived</controllingFieldValue>
+            <controllingFieldValue>Card Mistake</controllingFieldValue>
+            <valueName>Other</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Benefits Usage Issue</controllingFieldValue>
+            <controllingFieldValue>Earning Rewards</controllingFieldValue>
+            <valueName>System / Tech Glitch</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Benefits Usage Issue</controllingFieldValue>
+            <controllingFieldValue>Earning Rewards</controllingFieldValue>
+            <valueName>Rewards Expired</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Routing Issue</controllingFieldValue>
+            <valueName>Routing Failed</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Routing Issue</controllingFieldValue>
+            <valueName>Unexpected Result</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Ordering Issue</controllingFieldValue>
+            <valueName>Order Status</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Ordering Issue</controllingFieldValue>
+            <valueName>Order Issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Earning Rewards</controllingFieldValue>
+            <valueName>General Questions</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Lost / Stolen / Never Arrived</controllingFieldValue>
+            <valueName>Freeze &amp; Replacement Requested</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Lost / Stolen / Never Arrived</controllingFieldValue>
+            <valueName>Freeze &amp; Replacement Unsuccessful</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Card Mistake</controllingFieldValue>
+            <valueName>Ineligible Card Received</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Card Mistake</controllingFieldValue>
+            <valueName>Wrong Card (for Program) Received</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Card Mistake</controllingFieldValue>
+            <valueName>Someone Else’s Card Received</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Transaction Issue</controllingFieldValue>
+            <valueName>Eligible Item Error</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Transaction Issue</controllingFieldValue>
+            <valueName>In-Network Retailer Error</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Transaction Issue</controllingFieldValue>
+            <valueName>Available Funds Not Accepted</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Transaction Issue</controllingFieldValue>
+            <valueName>Card Declined</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

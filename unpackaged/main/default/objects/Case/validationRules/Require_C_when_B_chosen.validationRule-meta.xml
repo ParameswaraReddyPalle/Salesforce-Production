@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Require_C_when_B_chosen</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+
+  NOT( ISPICKVAL( Primary_Intent_B__c , &quot;&quot; ) ),
+    NOT(
+    OR(
+     
+      ISPICKVAL( Primary_Intent_B__c , &quot;User Unable to Log In&quot; ),
+      ISPICKVAL( Primary_Intent_B__c , &quot;Caller Refused Identification&quot; ),
+      ISPICKVAL( Primary_Intent_B__c , &quot;Device Compatibility &amp; Setup Issue&quot; ),
+      ISPICKVAL( Primary_Intent_B__c , &quot;Data Collection &amp; Usage Concern&quot; ),
+      ISPICKVAL( Primary_Intent_B__c , &quot;Other Issue&quot; ),
+
+      ISPICKVAL( Primary_Intent_B__c , &quot;Activation Issue&quot; ),
+
+      ISPICKVAL( Primary_Intent_B__c , &quot;Alcohol / Tobacco / Firearms&quot; ),
+      ISPICKVAL( Primary_Intent_B__c , &quot;Refund / Credit Requested&quot; ),
+
+      ISPICKVAL( Primary_Intent_B__c , &quot;Language Issue&quot; ),
+      ISPICKVAL( Primary_Intent_B__c , &quot;Authentication Issue&quot; ),
+      ISPICKVAL( Primary_Intent_B__c , &quot;Balance Issue&quot; ),
+
+      ISPICKVAL( Primary_Intent_B__c , &quot;Error Message&quot; ),
+      ISPICKVAL( Primary_Intent_B__c , &quot;Button Grayed Out&quot; ),
+      ISPICKVAL( Primary_Intent_B__c , &quot;Screen / Tab Display Issue&quot; ),
+      ISPICKVAL( Primary_Intent_B__c , &quot;Omni-Channel Slow&quot; ),
+      ISPICKVAL( Primary_Intent_B__c , &quot;Omni-Channel Not Working&quot; ),
+      ISPICKVAL( Primary_Intent_B__c , &quot;Transfer Issue&quot; ),
+      ISPICKVAL( Primary_Intent_B__c , &quot;Authentication Button Issue&quot; )
+    )
+  ),
+  
+  ISPICKVAL( Primary_Intent_C__c , &quot;&quot; )
+)</errorConditionFormula>
+    <errorMessage>When you select Primary Intent B, you must also select Primary Intent C.</errorMessage>
+</ValidationRule>

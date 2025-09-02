@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Desactivar mi cuenta</label>
+    <protected>false</protected>
+    <values>
+        <field>Client__c</field>
+        <value xsi:type="xsd:string">KP</value>
+    </values>
+    <values>
+        <field>Language__c</field>
+        <value xsi:type="xsd:string">Spanish</value>
+    </values>
+    <values>
+        <field>Message_1__c</field>
+        <value xsi:type="xsd:string">Puede desactivar su cuenta de recompensas de Kaiser Permanente dentro del menú de configuración. Una vez que desactive su cuenta, ya no obtendrá recompensas adicionales ni será elegible para premios de sorteos promocionales.
+Su tarjeta de débito Visa® prepagada seguirá activa durante este tiempo, a menos que también congele su tarjeta. Puede reactivar su cuenta en cualquier momento ingresando en kp.org/rewards.</value>
+    </values>
+</CustomMetadata>

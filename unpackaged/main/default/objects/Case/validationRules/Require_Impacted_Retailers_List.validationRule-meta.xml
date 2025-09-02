@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Require_Impacted_Retailers_List</fullName>
+    <active>true</active>
+    <description>This  validation makes the retailers impacted list as  required when retailer impacted is selected</description>
+    <errorConditionFormula>AND(NOT(ISBLANK(Retailers_Impacted__c)),ISBLANK(Impacted_Retailers_List__c))</errorConditionFormula>
+    <errorDisplayField>Impacted_Retailers_List__c</errorDisplayField>
+    <errorMessage>Please fill the Impacted retailers field or deselect the Retailer&#39;s Impacted values</errorMessage>
+</ValidationRule>

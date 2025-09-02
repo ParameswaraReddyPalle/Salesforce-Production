@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>¿Cómo y dónde puedo gastar las recompens</label>
+    <protected>false</protected>
+    <values>
+        <field>Client__c</field>
+        <value xsi:type="xsd:string">KP</value>
+    </values>
+    <values>
+        <field>Language__c</field>
+        <value xsi:type="xsd:string">Spanish</value>
+    </values>
+    <values>
+        <field>Message_1__c</field>
+        <value xsi:type="xsd:string">Su tarjeta Visa® prepagada para recompensas de Kaiser Permanente le permite comprar fácilmente artículos que favorecen su salud y bienestar. Úsela para pagar comestibles, artículos básicos para el hogar e incluso para comer afuera. Puede usar su tarjeta en línea o en la tienda en la mayoría de las principales tiendas minoristas que aceptan tarjetas Visa® prepagadas. 
+Al momento de pagar, use la tarjeta como una tarjeta de débito. No se requiere un PIN, pero, si se le solicita uno, seleccione “crédito” e ingrese los últimos cuatro dígitos del número de su tarjeta.  
+Si el total es mayor que el saldo de la tarjeta, se le solicitará una segunda forma de pago. 
+Su tarjeta de recompensas está diseñada para respaldar opciones saludables, por lo que no se acepta para comprar alcohol, tabaco, armas de fuego o explosivos, y es posible que no se pueda utilizar en tiendas donde estos sean los principales productos a la venta, como licorerías, vinerías, armerías, tiendas de artículos deportivos y discotecas.  </value>
+    </values>
+</CustomMetadata>

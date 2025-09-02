@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>update_ts__c</fullName>
+    <description>update_ts field in AWS.</description>
+    <inlineHelpText>update_ts field in AWS.</inlineHelpText>
+    <label>update_ts</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackTrending>false</trackTrending>
+    <type>DateTime</type>
+</CustomField>

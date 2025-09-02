@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Debit_Card__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Indicates if members of this group will be issued debit cards.</description>
+    <inlineHelpText>If this is selected it is an indication that at some members of this group could be issued Sunny debit cards. If this is not checked it is assumed that no members of this group should receive a card.</inlineHelpText>
+    <label>Debit Card</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

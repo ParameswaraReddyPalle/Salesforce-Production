@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Primary_Intent_C__c</fullName>
+    <label>Primary Intent C</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Primary_Intent_B__c</controllingField>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>General Questions</fullName>
+                <default>false</default>
+                <label>General Questions</label>
+            </value>
+            <value>
+                <fullName>Activation</fullName>
+                <default>false</default>
+                <label>Activation</label>
+            </value>
+            <value>
+                <fullName>Concerns</fullName>
+                <default>false</default>
+                <label>Concerns</label>
+            </value>
+            <value>
+                <fullName>Inquiry</fullName>
+                <default>false</default>
+                <label>Inquiry</label>
+            </value>
+            <value>
+                <fullName>Status</fullName>
+                <default>false</default>
+                <label>Status</label>
+            </value>
+            <value>
+                <fullName>Troubleshooting</fullName>
+                <default>false</default>
+                <label>Troubleshooting</label>
+            </value>
+            <value>
+                <fullName>Unsuccessful</fullName>
+                <default>false</default>
+                <label>Unsuccessful</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Ordering</controllingFieldValue>
+            <controllingFieldValue>Earning Rewards</controllingFieldValue>
+            <controllingFieldValue>Print / Digital</controllingFieldValue>
+            <controllingFieldValue>Logging In &amp; Account Preferences</controllingFieldValue>
+            <controllingFieldValue>Device Compatibility &amp; Setup</controllingFieldValue>
+            <controllingFieldValue>Data Collection &amp; Usage</controllingFieldValue>
+            <controllingFieldValue>Program Overview</controllingFieldValue>
+            <controllingFieldValue>Benefits Usage</controllingFieldValue>
+            <valueName>General Questions</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Ordering</controllingFieldValue>
+            <controllingFieldValue>Earning Rewards</controllingFieldValue>
+            <controllingFieldValue>Print / Digital</controllingFieldValue>
+            <controllingFieldValue>Logging In &amp; Account Preferences</controllingFieldValue>
+            <controllingFieldValue>Device Compatibility &amp; Setup</controllingFieldValue>
+            <controllingFieldValue>Data Collection &amp; Usage</controllingFieldValue>
+            <controllingFieldValue>Program Overview</controllingFieldValue>
+            <controllingFieldValue>Benefits Usage</controllingFieldValue>
+            <valueName>Concerns</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Earning Rewards</controllingFieldValue>
+            <controllingFieldValue>Logging In &amp; Account Preferences</controllingFieldValue>
+            <controllingFieldValue>Device Compatibility &amp; Setup</controllingFieldValue>
+            <controllingFieldValue>Card Activation</controllingFieldValue>
+            <valueName>Troubleshooting</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Card Replacement</controllingFieldValue>
+            <valueName>Inquiry</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Card Replacement</controllingFieldValue>
+            <valueName>Status</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Card Replacement</controllingFieldValue>
+            <valueName>Unsuccessful</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Card Activation</controllingFieldValue>
+            <valueName>Activation</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

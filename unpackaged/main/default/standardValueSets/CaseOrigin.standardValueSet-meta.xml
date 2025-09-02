@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StandardValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sorted>false</sorted>
+    <standardValue>
+        <fullName>Email</fullName>
+        <default>false</default>
+        <label>Email</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Phone</fullName>
+        <default>false</default>
+        <label>Phone</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Web</fullName>
+        <default>false</default>
+        <label>Web</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Facebook</fullName>
+        <default>false</default>
+        <label>Facebook</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Twitter</fullName>
+        <default>false</default>
+        <label>Twitter</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Chat</fullName>
+        <default>false</default>
+        <label>Chat</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Client Escalation</fullName>
+        <default>false</default>
+        <label>Client Escalation</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Client Grievance</fullName>
+        <default>false</default>
+        <label>Client Grievance</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Client Request</fullName>
+        <default>false</default>
+        <label>Client Request</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Executive Grievance</fullName>
+        <default>false</default>
+        <label>Executive Grievance</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Internal Partner</fullName>
+        <default>false</default>
+        <label>Internal Partner</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Member Email</fullName>
+        <default>false</default>
+        <label>Member Email</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Call Center</fullName>
+        <default>false</default>
+        <label>Call Center</label>
+    </standardValue>
+</StandardValueSet>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Case_Close_Resolution_Code</fullName>
+    <active>true</active>
+    <description>This will make the resolution code required when case is closed</description>
+    <errorConditionFormula>AND( TEXT(Status) = &#39;Closed&#39; ,ISBLANK(Resolution_Code__c),  RecordType.DeveloperName = &#39;IM_Case&#39; )</errorConditionFormula>
+    <errorDisplayField>Resolution_Code__c</errorDisplayField>
+    <errorMessage>Please enter the Resolution Code before closing the case.</errorMessage>
+</ValidationRule>

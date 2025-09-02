@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+        <help><!-- Map the ID of aws here --></help>
+        <label><!-- person_address_id --></label>
+        <name>person_address_id__c</name>
+    </CustomFieldTranslation>

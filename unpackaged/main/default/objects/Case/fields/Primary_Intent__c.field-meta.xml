@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Primary_Intent__c</fullName>
+    <externalId>false</externalId>
+    <formula>/* show A, then “ &gt; B” only if B isn’t blank, then “ &gt; C” only if C isn’t blank */  
+
+IF(
+  ISBLANK( TEXT( Primary_Intent_A__c ) ),
+  &quot;&quot;,
+  TEXT( Primary_Intent_A__c )
+)
+&amp; IF(
+  NOT( ISBLANK( TEXT( Primary_Intent_B__c ) ) ),
+  &quot; &gt; &quot; &amp; TEXT( Primary_Intent_B__c ),
+  &quot;&quot;
+)
+&amp; IF(
+  NOT( ISBLANK( TEXT( Primary_Intent_C__c ) ) ),
+  &quot; &gt; &quot; &amp; TEXT( Primary_Intent_C__c ),
+  &quot;&quot;
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Primary Intent</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,11 @@
+.note-bubble {
+  /* if you ever want a styled bubble, but we removed it in favor of textarea */
+}
+.notes-list {
+  max-height: 200px;
+  overflow-y: auto;
+}
+.note-item .slds-text-body_regular {
+  white-space: pre-wrap;
+  word-break:  break-word;
+}

@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionCalls>
+        <name>Screen_Pop_Contact</name>
+        <label>Screen-Pop Contact</label>
+        <locationX>50</locationX>
+        <locationY>647</locationY>
+        <actionName>addScreenPop</actionName>
+        <actionType>addScreenPop</actionType>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>screenPop</name>
+            <value>
+                <stringValue>[{&quot;id&quot;:&quot;283cdab8&quot;,&quot;targetObjectId&quot;:&quot;{!Find_Contact_by_Caller.Id}&quot;,&quot;isFocused&quot;:false}]</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>pendingServiceRoutingInteractionInfoInputList</name>
+        </inputParameters>
+        <nameSegment>addScreenPop</nameSegment>
+        <offset>0</offset>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </actionCalls>
+    <apiVersion>63.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <decisions>
+        <name>Contact_Found</name>
+        <label>Contact Found?</label>
+        <locationX>182</locationX>
+        <locationY>431</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>is_Contact_Found</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>Find_Contact_by_Caller.Id</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Link_VoiceCall_to_Contact</targetReference>
+            </connector>
+            <label>is Contact Found?</label>
+        </rules>
+    </decisions>
+    <description>Updated the account field in the voice call trigger</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>CleanedCallerNumber</name>
+        <dataType>String</dataType>
+        <expression>IF(
+  BEGINS({!$Record.FromPhoneNumber}, &quot;+1&quot;),
+  MID({!$Record.FromPhoneNumber}, 3, LEN({!$Record.FromPhoneNumber}) - 2),
+  {!$Record.FromPhoneNumber}
+)</expression>
+    </formulas>
+    <interviewLabel>VoiceCall → Contact Screen Pop {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>VoiceCall → Contact Screen Pop</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <name>Find_Contact_by_Caller</name>
+        <label>Find Contact by Caller</label>
+        <locationX>182</locationX>
+        <locationY>323</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Contact_Found</targetReference>
+        </connector>
+        <filterLogic>or</filterLogic>
+        <filters>
+            <field>Phone</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.FromPhoneNumber</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>MobilePhone</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.FromPhoneNumber</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>Phone</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>CleanedCallerNumber</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>MobilePhone</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>CleanedCallerNumber</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>Contact</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordUpdates>
+        <name>Link_VoiceCall_to_Contact</name>
+        <label>Link VoiceCall to Contact</label>
+        <locationX>50</locationX>
+        <locationY>539</locationY>
+        <connector>
+            <targetReference>Screen_Pop_Contact</targetReference>
+        </connector>
+        <inputAssignments>
+            <field>Account__c</field>
+            <value>
+                <elementReference>Find_Contact_by_Caller.AccountId</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>RelatedRecordId</field>
+            <value>
+                <elementReference>Find_Contact_by_Caller.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>56</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Find_Contact_by_Caller</targetReference>
+        </connector>
+        <object>VoiceCall</object>
+        <recordTriggerType>Create</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Deactivate my account</label>
+    <protected>false</protected>
+    <values>
+        <field>Client__c</field>
+        <value xsi:type="xsd:string">KP</value>
+    </values>
+    <values>
+        <field>Language__c</field>
+        <value xsi:type="xsd:string">English</value>
+    </values>
+    <values>
+        <field>Message_1__c</field>
+        <value xsi:type="xsd:string">You can deactivate your Kaiser Permanente rewards account within the settings menu. Once you deactivate your account, you&#39;ll no longer earn additional rewards or be eligible for promotional drawing prizes. Your Visa® prepaid debit card will still be active during this time unless you also freeze your card. You can re-activate your account at any time by returning to kp.org/rewards.</value>
+    </values>
+</CustomMetadata>

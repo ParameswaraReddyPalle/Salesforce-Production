@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>No he recibido mi recompensa</label>
+    <protected>false</protected>
+    <values>
+        <field>Client__c</field>
+        <value xsi:type="xsd:string">KP</value>
+    </values>
+    <values>
+        <field>Language__c</field>
+        <value xsi:type="xsd:string">Spanish</value>
+    </values>
+    <values>
+        <field>Message_1__c</field>
+        <value xsi:type="xsd:string">Para la mayoría de las actividades completadas, debería recibir su recompensa al instante. Sin embargo, para algunas actividades (p. ej., vacunarse contra la gripe), necesitamos verificar que la actividad se haya completado, lo que puede demorar hasta dos semanas.  
+Si completó una actividad y no recibió una recompensa, pero cree que debería haberla recibido, llame a nuestro equipo de atención al cliente de recompensas al 1-888-338-2120. Los representantes están disponibles de lunes a viernes, de 8:00 a.m. a 11:00 p.m., hora del este. </value>
+    </values>
+</CustomMetadata>

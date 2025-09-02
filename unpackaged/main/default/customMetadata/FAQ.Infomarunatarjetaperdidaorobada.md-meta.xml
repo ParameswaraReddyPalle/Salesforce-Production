@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Informar una tarjeta perdida o robada</label>
+    <protected>false</protected>
+    <values>
+        <field>Client__c</field>
+        <value xsi:type="xsd:string">KP</value>
+    </values>
+    <values>
+        <field>Language__c</field>
+        <value xsi:type="xsd:string">Spanish</value>
+    </values>
+    <values>
+        <field>Message_1__c</field>
+        <value xsi:type="xsd:string">Puede congelar su tarjeta de débito Visa® prepagada y solicitar una nueva en “Settings” (Configuración) &lt;br&gt;“Manage Card” (Administrar tarjeta). Si desea congelar su tarjeta por teléfono, llame a nuestro equipo de atención al cliente de recompensas al 1-888-338-2120. Los representantes están disponibles de lunes a viernes, de 8:00 a.m. a 11:00 p.m., hora del este.</value>
+    </values>
+</CustomMetadata>

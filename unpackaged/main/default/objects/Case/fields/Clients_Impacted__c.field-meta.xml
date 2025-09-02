@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Clients_Impacted__c</fullName>
+    <description>This field will have the impacted client details.</description>
+    <inlineHelpText>Please select the impacted clients.</inlineHelpText>
+    <label>Clients Impacted</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>KP</fullName>
+                <default>false</default>
+                <label>KP</label>
+            </value>
+            <value>
+                <fullName>HAP</fullName>
+                <default>false</default>
+                <label>HAP</label>
+            </value>
+            <value>
+                <fullName>Henry Ford</fullName>
+                <default>false</default>
+                <label>Henry Ford</label>
+            </value>
+            <value>
+                <fullName>Watco</fullName>
+                <default>false</default>
+                <label>Watco</label>
+            </value>
+            <value>
+                <fullName>Navitus</fullName>
+                <default>false</default>
+                <label>Navitus</label>
+            </value>
+            <value>
+                <fullName>Sunny Teams</fullName>
+                <default>false</default>
+                <label>Sunny Teams</label>
+            </value>
+            <value>
+                <fullName>Sunny - ETP</fullName>
+                <default>false</default>
+                <label>Sunny - ETP</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

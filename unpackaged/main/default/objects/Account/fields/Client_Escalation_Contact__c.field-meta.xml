@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Client_Escalation_Contact__c</fullName>
+    <description>Name of the person or group that members issues should be escalated to</description>
+    <externalId>false</externalId>
+    <inlineHelpText>This is the name of the individual or department that members should be transferred to if they issues and questions unrelated to the Sunny program, grievances, etc</inlineHelpText>
+    <label>Client Escalation Contact</label>
+    <length>50</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

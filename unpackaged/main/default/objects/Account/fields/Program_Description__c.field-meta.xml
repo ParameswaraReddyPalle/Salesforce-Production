@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Program_Description__c</fullName>
+    <description>Provides a description of the program the client/partner has implemented with Sunny</description>
+    <inlineHelpText>You can use the information in this field to help determine how a program should be operating for the members associated with it.</inlineHelpText>
+    <label>Program Description</label>
+    <length>32768</length>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

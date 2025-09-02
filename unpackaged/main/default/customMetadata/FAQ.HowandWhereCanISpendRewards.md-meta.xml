@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>How and Where Can I Spend Rewards?</label>
+    <protected>false</protected>
+    <values>
+        <field>Client__c</field>
+        <value xsi:type="xsd:string">KP</value>
+    </values>
+    <values>
+        <field>Language__c</field>
+        <value xsi:type="xsd:string">English</value>
+    </values>
+    <values>
+        <field>Message_1__c</field>
+        <value xsi:type="xsd:string">Your Kaiser Permanente rewards Visa® prepaid card makes it easy to shop for items that support your health and well-being. Use it to pay for groceries, household essentials, and even dining out. You can use your card online or in-store at most major retailers that accept Visa® prepaid cards. 
+At checkout, use the card like a debit card. A PIN isn’t required, but if prompted, select credit and enter the last 4 digits of your card number.  
+If your total is more than the card balance, the retailer may ask for a second form of payment. 
+Your rewards card is designed to support healthy choices, so it isn’t accepted for alcohol, tobacco, firearms, or explosives and may not be usable at stores where these are the main products sold such as liquor/wine stores, gun stores, sporting goods stores, and clubs.</value>
+    </values>
+</CustomMetadata>

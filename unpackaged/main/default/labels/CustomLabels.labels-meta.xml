@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomLabels xmlns="http://soap.sforce.com/2006/04/metadata">
+    <labels>
+        <fullName>EM_Chat_ChatBody_EstimatedWaitTimeInMinute_04IHs000000svg4_1908860</fullName>
+        <categories>EmbeddedMessaging</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>EM_Chat_ChatBody_EstimatedWaitTimeInMinute_04IHs000000svg4_1908860</shortDescription>
+        <value>Your estimated wait time is {0} minute.</value>
+    </labels>
+    <labels>
+        <fullName>EM_Chat_ChatBody_EstimatedWaitTimeInMinutes_04IHs000000svg4_5618101</fullName>
+        <categories>EmbeddedMessaging</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>EM_Chat_ChatBody_EstimatedWaitTimeInMinutes_04IHs000000svg4_5618101</shortDescription>
+        <value>Your estimated wait time is {0} minutes.</value>
+    </labels>
+    <labels>
+        <fullName>EM_Chat_ChatBody_NotRoutedToAgentRoutingResult_04IHs000000svg4_8431130</fullName>
+        <categories>EmbeddedMessaging</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>EM_Chat_ChatBody_NotRoutedToAgentRoutingResult_04IHs000000svg4_8431130</shortDescription>
+        <value>We’re sorry, all agents are currently busy. Please try again shortly, explore our FAQ for quick answers or call 1-888-338-2120.</value>
+    </labels>
+    <labels>
+        <fullName>EM_Container_Base_DefaultHeaderText_04IHs000000svg4_3179695</fullName>
+        <categories>EmbeddedMessaging</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>EM_Container_Base_DefaultHeaderText_04IHs000000svg4_3179695</shortDescription>
+        <value>Kaiser Permanente rewards chat</value>
+    </labels>
+    <labels>
+        <fullName>EM_Container_Base_ParticipantLeaveText_04IHs000000svg4_2224194</fullName>
+        <categories>EmbeddedMessaging</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>EM_Container_Base_ParticipantLeaveText_04IHs000000svg4_2224194</shortDescription>
+        <value>-</value>
+    </labels>
+    <labels>
+        <fullName>EM_Container_Base_SystemMessageTransferRequestSuccess_04IHs000000svg4_7229886</fullName>
+        <categories>EmbeddedMessaging</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>EM_Container_Base_SystemMessageTransferRequestSuccess_04IHs000000svg4_7229886</shortDescription>
+        <value>We are connecting you with a live agent. •</value>
+    </labels>
+    <labels>
+        <fullName>LA_Chat_ExtendedHeader_ChatStateHeaderGreeting_04IHs000000svfB_7331320</fullName>
+        <categories>Snap-ins</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LA_Chat_ExtendedHeader_ChatStateHeaderGreeting_04IHs000000svfB_7331320</shortDescription>
+        <value>Welcome! How can I assist you today?</value>
+    </labels>
+</CustomLabels>

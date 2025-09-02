@@ -1,0 +1,25 @@
+<apex:page controller="Auth0OAuthController" showHeader="false" sidebar="false">
+    <script>
+        window.addEventListener('load', function() {
+            const code = new URLSearchParams(window.location.search).get('code');
+            if (code) {
+                // Call Apex method to exchange code & store JWT
+                Visualforce.remoting.Manager.invokeAction(
+                    '{!$RemoteAction.Auth0OAuthController.exchangeAndStoreJwt}',
+                    code,
+                    function(result, event) {
+                        if (event.status) {
+                            console.log('JWT Stored:', result);
+                        } else {
+                            console.error('Failed:', event.message);
+                        }
+                        window.close(); // or redirect/notify parent
+                    }
+                );
+            } else {
+                console.error('No code parameter found');
+                window.close();
+            }
+        });
+    </script>
+</apex:page>

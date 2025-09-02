@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+        <help><!-- country_code field in AWS. --></help>
+        <label><!-- country_code --></label>
+        <name>country_code__c</name>
+    </CustomFieldTranslation>

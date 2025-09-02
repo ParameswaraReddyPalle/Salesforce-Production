@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Card declined</label>
+    <protected>false</protected>
+    <values>
+        <field>Client__c</field>
+        <value xsi:type="xsd:string">Navitus</value>
+    </values>
+    <values>
+        <field>Language__c</field>
+        <value xsi:type="xsd:string">English</value>
+    </values>
+    <values>
+        <field>Message_1__c</field>
+        <value xsi:type="xsd:string">If your Visa® Prepaid Card is declined for an expense, you will need to use another form of payment.
+
+There are several potential reasons why your card may be declined:
+1. Insufficient funds: Check if your card has enough funds to cover the transaction.
+2. Card restrictions: Your card can only be used at participating retailers for qualifying purchases. Make sure the expense aligns with these limitations.
+3. Expired card: Ensure your card is still valid and hasn&#39;t expired.
+4. Technical issues: There could be temporary technical issues with the retailer or payment processor.</value>
+    </values>
+</CustomMetadata>

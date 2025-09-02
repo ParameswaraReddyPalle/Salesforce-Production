@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Queue xmlns="http://soap.sforce.com/2006/04/metadata">
+    <doesSendEmailToMembers>false</doesSendEmailToMembers>
+    <name>T1 Call Queue</name>
+    <queueMembers>
+        <publicGroups>
+            <publicGroup>Omni_Team</publicGroup>
+        </publicGroups>
+        <users>
+            <user>knarayan@sunnybenefits.com</user>
+            <user>mthangavel@sunnybenefits.com.prod</user>
+            <user>ppalle@sunnybenefits.com</user>
+        </users>
+    </queueMembers>
+    <queueRoutingConfig>Default_For_Voice</queueRoutingConfig>
+    <queueSobject>
+        <sobjectType>VoiceCall</sobjectType>
+    </queueSobject>
+</Queue>
